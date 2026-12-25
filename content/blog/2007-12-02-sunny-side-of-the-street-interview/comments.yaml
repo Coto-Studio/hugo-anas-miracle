@@ -1,0 +1,14 @@
+- id: 18
+  name: Janega
+  date: 2007-12-06T16:43:00-05:00
+  picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
+  html: "<p>Amazing story man.. I had no idea.</p>"
+- id: 88
+  name: Janega
+  date: 2007-12-06T21:43:00-05:00
+  picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
+  html: "<p>Amazing story man.. I had no idea.</p>"
+- type: pingback
+  name: "Meeting for the first time – by Nelson/Roberto - Ana's Miracle"
+  url: https://anasmiracle.com/blog/2007/01/16/meeting-for-the-first-time-by-nelsonroberto/
+  html: "Pingback: <a href=\"https://anasmiracle.com/blog/2007/01/16/meeting-for-the-first-time-by-nelsonroberto/\" class=\"url\" rel=\"ugc external nofollow\">Meeting for the first time – by Nelson/Roberto - Ana's Miracle</a>"

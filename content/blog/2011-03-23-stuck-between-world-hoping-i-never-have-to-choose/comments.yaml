@@ -1,0 +1,28 @@
+- id: 113
+  name: Loriemayberry
+  date: 2011-03-24T04:56:00-04:00
+  picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
+  html: "<p>very moving post Nelson.  enjoyed.</p>"
+  replies:
+    - id: 114
+      name: Nelson de Witt
+      url: http://www.nelsondewitt.com
+      date: 2011-03-24T12:35:00-04:00
+      picture: https://static.anasmiracle.com/elsewhere/gravatar/074379bdf4db.jpg
+      html: "<p>Thanks Lorie. 🙂</p>"
+- id: 128
+  name: Mary
+  date: 2012-02-23T20:48:00-05:00
+  picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
+  html: "<p>You have two names yes&nbsp;and one very large family.&nbsp; You’ve been blessed in that YOU can be the bridge between the two worlds.&nbsp; </p>\n<p>Think of all the family you have&nbsp;to help and guide you, to enrich your life. &nbsp;I see this as wonderful!</p>\n<p>We all have to make decisions in life, some easy, some not.&nbsp; After meeting you and Luis yesterday, hearing your story, I&nbsp;am certain you will find a way to make that bridge work!</p>\n<p>It is normal to miss those you love&nbsp;and even sometimes to feel torn, no matter where you live.&nbsp; There is no need for you to “choose” between your worlds.&nbsp; </p>\n<p>Life&nbsp;has a good plan for&nbsp;you.&nbsp; Watch and see!&nbsp;&nbsp;</p>\n<p>Mary</p>\n<p>&nbsp; </p>"
+  replies:
+    - id: 129
+      name: Nelson de Witt
+      url: http://www.nelsondewitt.com
+      date: 2012-02-27T15:55:00-05:00
+      picture: https://static.anasmiracle.com/elsewhere/gravatar/929a07748f4a.jpg
+      html: "<p>Mary,</p>\n<p>Thanks so much. Looking forward to seeing you again next time I’m panama!</p>\n<p>Nelson</p>"
+- type: pingback
+  name: "Episode #09: Living with two identities with Nelson/Roberto"
+  url: http://www.identifyingnelson.com/2013/06/episode-09-living-with-two-identities-with-nelson-roberto/
+  html: "Pingback: <a href=\"http://www.identifyingnelson.com/2013/06/episode-09-living-with-two-identities-with-nelson-roberto/\" class=\"url\" rel=\"ugc external nofollow\">Episode #09: Living with two identities with Nelson/Roberto</a>"
