@@ -1,6 +1,6 @@
 {{ range $from, $to := hugo.Data.redirects }}
   {{ $.AddPage (dict
-    "path" (strings.TrimSuffix "/" $from)
+    "path" (printf "redirect%s" (replace (strings.TrimSuffix "/" $from) "/" "-"))
     "url" $from
     "title" $to
     "type" "redirect"
