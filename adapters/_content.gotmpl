@@ -1,0 +1,10 @@
+{{ range $from, $to := hugo.Data.redirects }}
+  {{ $.AddPage (dict
+    "path" (strings.TrimSuffix "/" $from)
+    "url" $from
+    "title" $to
+    "type" "redirect"
+    "build" (dict "list" "never" "render" "always")
+    "params" (dict "target" $to)
+  ) }}
+{{ end }}
