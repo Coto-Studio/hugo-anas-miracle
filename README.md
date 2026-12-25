@@ -13,3 +13,4 @@ bun run check
 - `adapters/` makes pages that have no file in `content/`: a page for every month with posts, taken from the dates in the folder names of `content/blog/`, and a redirect for every line of `data/redirects.yaml`.
 - `/feed/httpd.conf` is part of the built site. It makes the web server answer `/feed/` with `index.xml`.
 - A page shows its comments when there is a `comments.yaml` beside it.
+- Content is Markdown. What Markdown cannot say is a shortcode in `layouts/_shortcodes/`, or a class written under a paragraph or after a heading, such as `{.indented}`.
