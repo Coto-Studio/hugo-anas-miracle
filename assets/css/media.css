@@ -18,7 +18,6 @@
 }
 
 iframe,
-object,
 :is(.entry-content, .comment-content, .widget) img {
 	max-inline-size: 100%;
 }

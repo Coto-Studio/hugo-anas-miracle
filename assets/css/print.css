@@ -5,7 +5,6 @@ body {
 
 #branding,
 #content nav:not(.paged #nav-above),
-#respond,
 .reply,
 .widget-area,
 #colophon {
@@ -38,6 +37,13 @@ body {
 
 .singular:not(.page) .hentry {
 	padding-block: 0;
+}
+
+.singular #author-info {
+	margin-inline: 0;
+	padding: 0;
+	border: 0;
+	background: none;
 }
 
 .entry-title {

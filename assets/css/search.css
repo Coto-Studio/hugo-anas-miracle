@@ -31,10 +31,6 @@
 	}
 }
 
-.no-results #s {
-	inline-size: 75%;
-}
-
 .not-found.error404 {
 	#searchform {
 		overflow: hidden;

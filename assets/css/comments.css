@@ -109,49 +109,7 @@
 .nocomments {
 	margin-block: 26px;
 	color: #aaa;
-	font-size: var(--text-large);
+	font-size: 24px;
 	font-weight: 100;
 	text-align: center;
-}
-
-#respond {
-	position: relative;
-	inline-size: var(--measure);
-	margin-block-end: var(--space-flow);
-	margin-inline: auto;
-	padding: var(--space-flow);
-	border: 1px solid #d3d3d3;
-	border-radius: var(--radius);
-	background: #ddd;
-
-	@media (width <= 800px) {
-		inline-size: auto;
-	}
-
-	p {
-		margin-block: 10px;
-		font-size: var(--text-small);
-	}
-}
-
-#reply-title {
-	font-size: var(--text-large);
-	font-weight: bold;
-	line-height: 30px;
-}
-
-#cancel-comment-reply-link {
-	position: absolute;
-	inset-block-start: 1.1em;
-	inset-inline-end: var(--space-flow);
-	color: var(--color-muted);
-	font-size: var(--text-label);
-	font-weight: normal;
-	letter-spacing: 0.05em;
-	line-height: 2.2em;
-	text-transform: uppercase;
-
-	&:not(:hover) {
-		text-decoration: none;
-	}
 }

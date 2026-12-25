@@ -8,6 +8,7 @@
 @import "search.css" layer(components);
 @import "navigation.css" layer(components);
 @import "posts.css" layer(components);
+@import "author.css" layer(components);
 @import "media.css" layer(components);
 @import "comments.css" layer(components);
 @import "widgets.css" layer(components);

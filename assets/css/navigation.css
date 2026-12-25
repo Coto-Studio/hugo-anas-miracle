@@ -9,14 +9,14 @@
 		font-weight: bold;
 		line-height: 2.2em;
 	}
+
+	.meta-nav {
+		font-weight: normal;
+	}
 }
 
 .nav-next {
 	margin-inline-start: auto;
-}
-
-.meta-nav {
-	font-weight: normal;
 }
 
 body:not(.paged) #nav-above {

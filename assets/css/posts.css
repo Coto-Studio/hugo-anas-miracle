@@ -1,5 +1,6 @@
 .page-title,
 :is(.entry-content, .comment-content) h3,
+.widget-title,
 .error404 .widgettitle {
 	font-size: var(--text-label);
 	letter-spacing: 0.1em;
@@ -7,10 +8,14 @@
 	text-transform: uppercase;
 }
 
-.page-title {
-	margin-block-end: 2.6em;
+.page-title,
+.widget-title {
 	color: var(--color-muted);
 	font-weight: 500;
+}
+
+.page-title {
+	margin-block-end: 2.6em;
 
 	a {
 		font-size: var(--text-small);
@@ -20,8 +25,7 @@
 	}
 }
 
-.hentry,
-.no-results {
+.hentry {
 	margin-block-end: var(--space-flow);
 	padding-block-end: var(--space-flow);
 }

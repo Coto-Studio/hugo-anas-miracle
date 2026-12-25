@@ -1,0 +1,39 @@
+#author-info {
+	display: grid;
+	grid-template-columns: 108px 1fr;
+	overflow: hidden;
+	font-size: var(--text-small);
+
+	.singular & {
+		margin: 2.2em -35.6% 0 -35.4%;
+		padding: 20px 35.4%;
+		border: solid var(--color-border);
+		border-width: 1px 0;
+		background: var(--color-panel);
+
+		@media (width <= 800px) {
+			margin-inline: -8.8%;
+			padding-inline: 8.8%;
+		}
+	}
+
+	.archive & {
+		margin-block-end: 2.2em;
+		padding-block-end: 2.2em;
+		border-block-end: 1px solid var(--color-border);
+	}
+
+	img {
+		padding: 3px;
+		border-radius: var(--radius);
+		background: var(--color-page);
+		box-shadow: 0 1px 2px #bbb;
+	}
+
+	h2 {
+		margin-block: 5px 10px;
+		color: var(--color-heading);
+		font-size: var(--text-regular);
+		font-weight: bold;
+	}
+}

@@ -26,59 +26,12 @@
 	}
 }
 
-.widget .wp-block-latest-posts,
 .tagcloud ul {
 	list-style: none;
 }
 
 .tagcloud li {
 	display: inline-block;
-}
-
-.wp-block-latest-comments {
-	margin: 0;
-	font-size: var(--text-regular);
-	list-style: none;
-
-	li {
-		margin-block-end: 2.625em;
-	}
-
-	footer {
-		color: var(--color-muted);
-		font-size: var(--text-small);
-		line-height: 2.2em;
-	}
-}
-
-.widget_search {
-	form {
-		margin-block-end: var(--space-flow);
-	}
-
-	div {
-		display: flex;
-	}
-
-	input[type="search"] {
-		appearance: none;
-		flex-grow: 1;
-		min-inline-size: 3rem;
-		margin: 0;
-		padding: 8px;
-		border: 1px solid #949494;
-	}
-
-	button {
-		margin: 0;
-		margin-inline-start: 10px;
-		padding: calc(0.667em + 2px) calc(1.333em + 2px);
-		border: 0;
-		background: #32373c;
-		color: var(--color-page);
-		font: inherit;
-		cursor: pointer;
-	}
 }
 
 .not-found.error404 .entry-content {

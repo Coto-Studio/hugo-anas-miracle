@@ -24,7 +24,7 @@ input {
 }
 
 body {
-	background: var(--color-canvas) url("https://static.anasmiracle.com/2011/02/Collages.jpg") center / contain fixed;
+	background: var(--color-canvas) url("https://static.anasmiracle.com/2011/02/Collages.jpg") fixed;
 }
 
 :focus {
@@ -68,14 +68,8 @@ blockquote {
 	}
 
 	@media (width <= 650px) {
-		&:not(.wp-block-quote) {
-			margin-inline: 0;
-		}
+		margin-inline: 0;
 	}
-}
-
-.wp-block-quote {
-	overflow-wrap: break-word;
 }
 
 ul,
