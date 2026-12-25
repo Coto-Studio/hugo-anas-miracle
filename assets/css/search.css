@@ -23,11 +23,18 @@
 			inline-size: 85%;
 			border-color: #000;
 			background-color: #666;
-			color: var(--color-title);
+			background-image: url("/images/search-light.png");
+			color: #fff;
+			color-scheme: dark;
 			transition: background-color 400ms;
 
+			&::placeholder {
+				color: #eee;
+				opacity: 1;
+			}
+
 			&:focus {
-				background-color: #bbb;
+				background-color: #444;
 			}
 		}
 	}
