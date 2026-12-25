@@ -1,10 +1,11 @@
-import { afterAll, beforeAll, describe, expect, test } from "bun:test";
+import { afterAll, beforeAll, beforeEach, describe, expect, test } from "bun:test";
 import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { buildSite } from "./built-site.js";
 
 const INDEX_PATH = "/_search/";
 const BATCH_SIZE = 10;
+const OWN_HOST_ONLY = "default-src 'self' 'unsafe-inline' data:";
 const PUPUSAS = [
   "/blog/2010/12/31/return-to-el-salvador-photo-essay/",
   "/blog/2010/12/29/return-to-el-salvador-the-escobars/",
@@ -21,13 +22,29 @@ const READ_PAGE = `(() => {
     boxes: [...document.querySelectorAll("input[name=q]")].map((input) => input.value),
     hasMore: !main.querySelector("button").hidden,
     injected: document.querySelectorAll("b, main img").length,
+    outside: performance.getEntriesByType("resource")
+      .map((entry) => entry.name)
+      .filter((name) => new URL(name).origin !== location.origin),
   };
 })()`;
 
 let site;
 let server;
+let otherHost;
 let view;
+let isViewBusy = false;
+const askedOfOtherHost = [];
 let isIndexServed = true;
+
+function canaryFile(pathname) {
+  const files = {
+    "/canary.html": ["text/html", `<link rel="stylesheet" href="/canary.css"><img src="${otherHost.url}html.png">`],
+    "/canary.css": ["text/css", `body { background-image: url(${otherHost.url}css.png) }`],
+  };
+  if (!Object.hasOwn(files, pathname)) return null;
+  const [type, body] = files[pathname];
+  return new Response(body, { headers: { "content-type": type } });
+}
 
 function serveFile(request) {
   const { pathname } = new URL(request.url);
@@ -37,31 +54,64 @@ function serveFile(request) {
   return existsSync(file) ? new Response(Bun.file(file)) : new Response(null, { status: 404 });
 }
 
+function serveOwnHostOnly(request) {
+  const response = canaryFile(new URL(request.url).pathname) ?? serveFile(request);
+  response.headers.set("content-security-policy", OWN_HOST_ONLY);
+  return response;
+}
+
+async function useView(action) {
+  if (isViewBusy) {
+    view.close();
+    view = null;
+  }
+  view ??= new Bun.WebView({ width: 1280, height: 900 });
+  isViewBusy = true;
+  const result = await action();
+  isViewBusy = false;
+  return result;
+}
+
 async function open(address) {
-  await view.navigate(new URL(address, server.url).href);
-  await view.evaluate(`new Promise((resolve) => {
-    const check = () => {
-      const isAnswered = document.querySelector("main [role=status]").textContent !== "";
-      const hasMessage = document.querySelector(".search-message:not([hidden])");
-      if (isAnswered || hasMessage) resolve(true);
-      else setTimeout(check, 10);
-    };
-    check();
-  })`);
-  return view.evaluate(READ_PAGE);
+  const page = await useView(async () => {
+    await view.navigate(new URL(address, server.url).href);
+    await view.evaluate(`new Promise((resolve) => {
+      const check = () => {
+        const isAnswered = document.querySelector("main [role=status]").textContent !== "";
+        const hasMessage = document.querySelector(".search-message:not([hidden])");
+        if (isAnswered || hasMessage) resolve(true);
+        else setTimeout(check, 10);
+      };
+      check();
+    })`);
+    return view.evaluate(READ_PAGE);
+  });
+  expect(page.outside).toEqual([]);
+  return page;
 }
 
 const ask = (query) => open(`/search/?q=${encodeURIComponent(query)}`);
 
 beforeAll(async () => {
   site = await buildSite("dev");
-  server = Bun.serve({ port: 0, fetch: serveFile });
-  view = new Bun.WebView({ width: 1280, height: 900 });
+  server = Bun.serve({ port: 0, fetch: serveOwnHostOnly });
+  otherHost = Bun.serve({
+    port: 0,
+    fetch: (request) => {
+      askedOfOtherHost.push(new URL(request.url).pathname);
+      return new Response(null, { status: 404 });
+    },
+  });
+});
+
+beforeEach(() => {
+  isIndexServed = true;
 });
 
 afterAll(async () => {
   view?.close();
   await server?.stop(true);
+  await otherHost?.stop(true);
   await site?.remove();
 });
 
@@ -93,9 +143,11 @@ describe("search page", () => {
     expect(total).toBeGreaterThan(BATCH_SIZE);
     expect(page.addresses).toHaveLength(BATCH_SIZE);
     while (page.hasMore) {
-      await view.scrollTo("#search-more");
-      await view.click("#search-more");
-      page = await view.evaluate(READ_PAGE);
+      page = await useView(async () => {
+        await view.scrollTo("#search-more");
+        await view.click("#search-more");
+        return view.evaluate(READ_PAGE);
+      });
     }
     expect(new Set(page.addresses).size).toBe(total);
     expect(page.dates).toEqual(page.dates.toSorted((a, b) => Date.parse(b) - Date.parse(a)));
@@ -135,8 +187,18 @@ describe("search page", () => {
   test("says so when the index cannot be loaded", async () => {
     isIndexServed = false;
     const page = await ask("pupusas");
-    isIndexServed = true;
     expect(page.text[0]).toBe("Search Is Not Working");
+  });
+});
+
+describe("test server", () => {
+  test("keeps a page from requesting anything from another host", async () => {
+    const background = await useView(async () => {
+      await view.navigate(new URL("/canary.html", server.url).href);
+      return view.evaluate("getComputedStyle(document.body).backgroundImage");
+    });
+    expect(background).toContain("css.png");
+    expect(askedOfOtherHost).toEqual([]);
   });
 });
 

@@ -10,7 +10,7 @@ hugo --minify --environment main
 bun run check
 ```
 
-`bun run check` builds the site with the `main` and `dev` settings and fails on a warning, a broken link inside the site, an ID used twice on a page, a search that does not give the right answer, or a `Dockerfile` whose Hugo differs from the one the site allows. Run it before every commit. It needs Bun 1.5+ and the Hugo version in `config/_default/module.toml`. The search tests open a browser through Bun: the system's own on a Mac, an installed Chrome elsewhere.
+`bun run check` builds the site with the `main` and `dev` settings and fails on a warning, a broken link inside the site, an ID used twice on a page, a search that does not give the right answer, or a `Dockerfile` whose Hugo differs from the one the site allows. Run it before every commit. It needs Bun 1.5+ and the Hugo version in `config/_default/module.toml`. The search tests open a browser through Bun: the system's own on a Mac, an installed Chrome elsewhere. Their server stops pages from loading anything from another host, so the gate does not use the network.
 
 To run the site as it is served:
 
