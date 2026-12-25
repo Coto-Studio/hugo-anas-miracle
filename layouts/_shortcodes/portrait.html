@@ -1,6 +1,17 @@
-<div class="portrait"><figure>
-{{- with .Get "link" }}<a href="{{ . }}">{{ end -}}
-<img class="framed" src="{{ .Get "src" }}" alt="" width="{{ .Get "width" }}" height="{{ .Get "height" }}">
-{{- if .Get "link" }}</a>{{ end -}}
-{{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end -}}
-</figure></div>
+{{ if .Get "clear" }}
+	<div class="portrait-break"></div>
+{{ end }}
+<div class="portrait">
+	<figure>
+		{{- with .Get "link" -}}
+			<a href="{{ . }}">
+		{{- end -}}
+			<img class="framed" src="{{ .Get "src" }}" alt="" width="{{ .Get "width" }}" height="{{ .Get "height" }}">
+		{{- if .Get "link" -}}
+			</a>
+		{{- end -}}
+		{{- with .Get "caption" -}}
+			<figcaption>{{ . }}</figcaption>
+		{{- end -}}
+	</figure>
+</div>

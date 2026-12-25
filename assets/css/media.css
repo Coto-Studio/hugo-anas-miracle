@@ -82,13 +82,12 @@ figcaption {
 	}
 }
 
+.portrait-break {
+	clear: both;
+	margin-block-end: 0.8125em;
+}
+
 .portrait {
-	clear: left;
-
-	&:not(:first-child) {
-		padding-block-start: 1em;
-	}
-
 	figure {
 		display: table;
 		float: left;

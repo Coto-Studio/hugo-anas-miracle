@@ -9,12 +9,14 @@ aliases:
 Ana was Nelson/Roberto’s and Eva’s mother. She fought and died as a guerrilla in the Salvadoran civil war. Milagro means miracle in english and she is the inspiration for this site and [the upcoming book Missing Mila](/the-book/).
 
 [Posts about Ana](/blog/tag/ana/)
+{.more-space-below}
 
 {{< portrait src="https://static.anasmiracle.com/2010/05/0024-150x150.jpg" width="150" height="150" link="https://static.anasmiracle.com/2010/05/0024.jpg" caption="Mama Chila" >}}
 
 The mother of Ana and the matriarch of the family Mama Chila passed away in August of 2008. It was due to incredible strength and perseverance that we are here today. She was the driving force to find Nelson/Roberto and unify our two very different families. We will never forget all that she has done for our family.
 
 [Posts about Mama Chila](/blog/tag/mama-chila/)
+{.space-below}
 
 {{< portrait src="https://static.anasmiracle.com/2010/05/square_meduim-300x300.jpg" width="300" height="300" caption="Nelson/Roberto" >}}
 
@@ -22,6 +24,7 @@ The son of Ana Milagro he was separated from the family shortly before his first
 
 [Posts about Nelson/Roberto](/blog/tag/roberto/)\
 [Posts by Nelson/Roberto](/blog/author/dewittn/)
+{.space-below}
 
 {{< portrait src="https://static.anasmiracle.com/2010/08/EVA-200x300.jpg" width="200" height="300" link="/blog/author/lagatita/" >}}
 
@@ -35,6 +38,7 @@ Eva is the only daughter of Ana Milagro. She grew up in Central America, living 
 Margaret is the adoptive mother of Nelson/Roberto. She and her husband Thomas adopted Nelson in 1983 in Honduras under mysterious circumstances. She has just finished writing a book about the adoption and reuniting with Nelson’s birth family. It is being published and should be out fall 2011.
 
 [Posts about Margaret](/blog/tag/margaret/)
+{.space-below}
 
 {{< portrait src="https://static.anasmiracle.com/2009/07/Toto-Website-002-200x300.jpg" width="200" height="300" caption="Ernesto Coto" >}}
 
@@ -43,9 +47,7 @@ Ernesto Coto – Ernesto is Ana’s oldest son. He grew up primarily in Panama h
 [Posts about Ernesto](/blog/tag/ernesto/)\
 [Posts by Ernesto](/blog/author/eacoto/)
 
-##
-
-{{< portrait src="https://static.anasmiracle.com/2009/07/photo.jpeg" width="540" height="720" caption="Derek de Witt" >}}
+{{< portrait src="https://static.anasmiracle.com/2009/07/photo.jpeg" width="540" height="720" caption="Derek de Witt" clear="true" >}}
 
 Derek de Witt – The biological son of Margaret and Tom, Derek grew up with Nelson/Roberto in the Boston area. He has also spent a lot of time in Central America learning Spanish and studying sea turtles. He has been a big help as a translator for the family.
 

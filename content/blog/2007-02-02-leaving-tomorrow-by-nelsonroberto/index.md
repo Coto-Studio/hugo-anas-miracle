@@ -23,6 +23,7 @@ I miss you so,\
 Seems like it’s been forever,\
 That you’ve been gone,\
 Please come back home…
+{.space-above}
 
 Its about 10 or 11 at night and I’m laying in bed listening to Fort Minor’s “Where’d You Go?” Estefany is laying next to me sharing the earphones. She is crying softly. I hate to see my sister cry. She is almost 15 and she still cries every time I leave. I wish I could stay. I wish I could spend more time with her and with everyone else. This time it even harder to say goodbye because I know I won’t be back for maybe a year.
 

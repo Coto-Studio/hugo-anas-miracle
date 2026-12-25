@@ -13,6 +13,7 @@ aliases:
   - /2010/07/philip-bloomphilipbloom-workshop-recap/
 ---
 This past weekend I attended a workshop taught by [Philip Bloom](http://philipbloom.net/). It was hosted by [The Boston Final Cut User Group](http://www.bosfcpug.org/) and [Rule Boston](http://www.rule.com/). The workshop was 7 hours packed full of information about how to use digital SLRs for film making. Being new to shooting with DSLRs, it was very helpful.
+{.space-above}
 
 I want to share with you some of my take aways from the event. There was a lot of information covered so I’m only going to share what is relevant  to a documentary film, like the one [I am working on](/blog/2010/06/21/start-of-something-new-making-a-documentary/).
 

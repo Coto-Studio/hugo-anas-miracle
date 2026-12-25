@@ -160,6 +160,18 @@ body:not(.singular) .entry-header :is(.entry-title, .entry-meta) {
 		margin-block-end: 0;
 	}
 
+	.space-above {
+		margin-block-start: var(--space-flow);
+	}
+
+	.space-below {
+		margin-block-end: calc(3 * var(--space-flow));
+	}
+
+	.more-space-below {
+		margin-block-end: calc(5 * var(--space-flow));
+	}
+
 	.flickr-pink {
 		color: #ff1c92;
 	}
