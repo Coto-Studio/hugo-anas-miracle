@@ -14,8 +14,6 @@ aliases:
 ---
 Today is my adopted mother’s birthday so I just wanted to say Happy Birthday to her and to thank her for everything she has done for me over the years. I always think of you and dad when I hear this song.
 
-\<object width=”480″ height=”385″>\<param name=”movie” value=”http://www.youtube.com/v/3IUKqHH717Q?fs=1\&amp;hl=en_US”>\</param>\<param name=”allowFullScreen” value=”true”>\</param>\<param name=”allowscriptaccess” value=”always”>\</param>\<embed src=”http://www.youtube.com/v/3IUKqHH717Q?fs=1\&amp;hl=en_US” type=”application/x-shockwave-flash” allowscriptaccess=”always” allowfullscreen=”true” width=”480″ height=”385″>\</embed>\</object>
-
 “Motherfather”
 
 [Chorus]\
