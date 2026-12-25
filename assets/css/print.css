@@ -3,28 +3,27 @@ body {
 	font-size: 10pt;
 }
 
-#branding,
-#content nav:not(.paged #nav-above),
-.reply,
-.widget-area,
-#colophon {
+.site-header,
+.post-nav:not(.paged .nav-above),
+.sidebar,
+.site-footer {
 	display: none;
 }
 
-#page {
+.site {
 	max-inline-size: 100%;
 	margin-block-end: 0;
 }
 
-#main {
+.columns {
 	display: block;
 }
 
-#content {
+main {
 	margin-inline: var(--gutter);
 
 	@media (width > 800px) {
-		body:not(.error404) & {
+		body:not(.not-found) & {
 			margin-inline: 0;
 		}
 	}
@@ -35,11 +34,11 @@ body {
 	inline-size: 100%;
 }
 
-.singular:not(.page) .hentry {
+.singular:not(.page) .entry {
 	padding-block: 0;
 }
 
-.singular #author-info {
+.singular .author-box {
 	margin-inline: 0;
 	padding: 0;
 	border: 0;
@@ -58,7 +57,7 @@ footer.entry-meta a[rel="bookmark"]:any-link::after {
 	content: " [" attr(href) "] ";
 }
 
-.commentlist {
+.comment-list {
 	> .comment {
 		margin-inline-start: 0;
 		background: none;
@@ -84,7 +83,7 @@ footer.entry-meta a[rel="bookmark"]:any-link::after {
 		margin-block-start: var(--space-flow);
 	}
 
-	.fn {
+	.comment-author {
 		display: block;
 	}
 }

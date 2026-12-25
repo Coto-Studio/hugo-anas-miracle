@@ -18,24 +18,15 @@
 }
 
 iframe,
-:is(.entry-content, .comment-content, .widget) img {
+:is(.entry-content, .widget) img {
 	max-inline-size: 100%;
-}
-
-img:is([sizes="auto" i], [sizes^="auto," i]) {
-	contain-intrinsic-size: 3000px 1500px;
 }
 
 p img {
 	margin-block-start: 0.4em;
 }
 
-img:is(.size-large, .size-full) {
-	block-size: auto;
-	max-inline-size: 97.5%;
-}
-
-img:is([class*="align"], [class*="wp-image-"]) {
+img:is([class*="align"], .framed) {
 	block-size: auto;
 	max-inline-size: calc(100% - 14px);
 	padding: 6px;
@@ -51,7 +42,7 @@ img:is(.alignleft, .alignright) {
 	margin-block-end: var(--space-flow);
 }
 
-.wp-caption {
+.caption {
 	max-inline-size: calc(100% - 18px);
 	margin-block: 0.4em var(--space-flow);
 	padding: 9px;
@@ -69,69 +60,38 @@ img:is(.alignleft, .alignright) {
 	}
 }
 
-.wp-caption-text,
-figcaption {
-	font-family: var(--font-caption);
-	font-size: var(--text-small);
-}
-
-:where(.wp-caption-text, figure[class^="wp-block-"] > figcaption) {
-	position: relative;
-	padding: 3px 0 5px 40px;
-	color: var(--color-muted);
-
-	&::before {
-		position: absolute;
-		inset-block-start: 0;
-		inset-inline-start: 10px;
-		content: "\2014";
-		font-size: var(--text-medium);
-		font-style: normal;
-		font-weight: bold;
-	}
-}
-
-.wp-caption-text {
-	margin-block-end: 0.6em;
-	padding-block-start: 10px;
-
-	&::before {
-		inset-block-start: 7px;
-	}
-}
-
 figcaption {
 	margin-block: 0.5em 1em;
-}
+	font-family: var(--font-caption);
+	font-size: var(--text-small);
 
-figure[class^="wp-block-"] {
-	margin-inline: 0;
+	.caption & {
+		position: relative;
+		margin-block: 0 0.6em;
+		padding: 10px 0 5px 40px;
+		color: var(--color-muted);
 
-	> figcaption {
-		max-inline-size: calc(100% - 18px);
-		margin-block-end: var(--space-flow);
+		&::before {
+			position: absolute;
+			inset-block-start: 7px;
+			inset-inline-start: 10px;
+			content: "\2014";
+			font-size: var(--text-medium);
+			font-weight: bold;
+		}
 	}
 }
 
 .wp-block-image {
-	&:is(.alignleft, .alignright),
-	:is(.alignleft, .alignright) {
+	.alignleft {
 		display: table;
+		float: left;
+		margin: 0.5em 1em 0.5em 0;
 
 		> figcaption {
 			display: table-caption;
 			caption-side: bottom;
 		}
-	}
-
-	.alignleft {
-		float: left;
-		margin: 0.5em 1em 0.5em 0;
-	}
-
-	.alignright {
-		float: right;
-		margin: 0.5em 0 0.5em 1em;
 	}
 
 	> a,
@@ -150,15 +110,6 @@ figure[class^="wp-block-"] {
 
 .wp-block-embed {
 	overflow-wrap: break-word;
-
-	&:is(.alignleft, .alignright) {
-		inline-size: 100%;
-		max-inline-size: 360px;
-
-		iframe {
-			min-inline-size: 280px;
-		}
-	}
 }
 
 [class*="wp-embed-aspect-"] iframe {

@@ -1,15 +1,11 @@
-#branding {
+.site-header {
 	display: grid;
 	grid-template-columns: 100%;
 	border-block-start: 2px solid #bbb;
 
-	> hgroup,
-	> a {
-		grid-area: 1 / 1;
-	}
-
 	> a {
 		z-index: 1;
+		grid-area: 1 / 1;
 	}
 
 	img {
@@ -18,7 +14,7 @@
 		block-size: auto;
 	}
 
-	.only-search {
+	.search-form {
 		z-index: 1;
 		grid-area: 2 / 1;
 		justify-self: end;

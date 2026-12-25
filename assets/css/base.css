@@ -27,8 +27,9 @@ body {
 	background: var(--color-canvas) url("https://static.anasmiracle.com/2011/02/Collages.jpg") fixed;
 }
 
-:focus {
-	outline: 0;
+:focus-visible {
+	outline: 2px solid var(--color-link);
+	outline-offset: 2px;
 }
 
 a {
@@ -130,7 +131,7 @@ figure {
 	margin: 0 0 1em;
 }
 
-input:is([type="text"], [type="email"], [type="url"], [type="number"]) {
+input:is([type="search"], [type="text"], [type="email"], [type="url"], [type="number"]) {
 	padding: 3px;
 	border: 1px solid var(--color-border);
 	background: #fafafa;

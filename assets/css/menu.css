@@ -1,16 +1,12 @@
-#access {
+.main-menu {
 	grid-area: 2 / 1;
 	margin-block-end: 6px;
+	padding-inline: var(--gutter) calc(var(--gutter) + 205px);
 	background: linear-gradient(#252525, #0a0a0a);
 	box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
 
-	div {
-		margin-inline: var(--gutter);
-		padding-inline-end: 205px;
-
-		@media (width <= 650px) {
-			padding-inline-end: 0;
-		}
+	@media (width <= 650px) {
+		padding-inline-end: var(--gutter);
 	}
 
 	ul {
@@ -34,13 +30,16 @@
 		text-decoration: none;
 	}
 
-	li:hover > a,
-	a:focus {
+	a:is(:hover, :focus) {
 		background: linear-gradient(#f9f9f9, #e5e5e5);
 		color: var(--color-text);
 	}
 
-	:is(.current-menu-item, .current_page_item) > a {
+	a:focus-visible {
+		outline-offset: -2px;
+	}
+
+	[aria-current] {
 		font-weight: bold;
 	}
 }

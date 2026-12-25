@@ -1,47 +1,47 @@
-#s {
-	block-size: 22px;
-	padding: 4px 10px 4px 28px;
-	border-radius: 2px;
-	background: url("/images/search.png") no-repeat 5px 6px;
-	font-size: var(--text-medium);
-	line-height: 1.2em;
-}
+.search-form {
+	label {
+		display: contents;
+	}
 
-#searchsubmit {
-	display: none;
-}
+	input {
+		box-sizing: content-box;
+		block-size: 22px;
+		padding: 4px 10px 4px 28px;
+		border-radius: 2px;
+		appearance: none;
+		background: url("/images/search.png") no-repeat 5px 6px;
+		font-size: var(--text-medium);
+		line-height: 1.2em;
+	}
 
-#branding {
-	#searchform {
+	.site-header & {
 		display: flex;
 		justify-content: end;
-	}
 
-	#s {
-		flex-shrink: 0;
-		inline-size: 85%;
-		border-color: #000;
-		background-color: #666;
-		color: var(--color-title);
-		transition: background-color 400ms;
+		input {
+			flex-shrink: 0;
+			inline-size: 85%;
+			border-color: #000;
+			background-color: #666;
+			color: var(--color-title);
+			transition: background-color 400ms;
 
-		&:focus {
-			background-color: #bbb;
+			&:focus {
+				background-color: #bbb;
+			}
 		}
 	}
-}
 
-.not-found.error404 {
-	#searchform {
+	.not-found main & {
 		overflow: hidden;
 		margin: 0 -8.9% var(--space-flow);
 		padding: var(--space-flow) 8.9%;
 		border: solid var(--color-border);
 		border-width: 1px 0;
 		background: var(--color-panel);
-	}
 
-	#s {
-		inline-size: 95%;
+		input {
+			inline-size: 95%;
+		}
 	}
 }

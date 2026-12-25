@@ -1,4 +1,4 @@
-.widget-area {
+.sidebar {
 	font-size: var(--text-small);
 }
 
@@ -26,15 +26,17 @@
 	}
 }
 
-.tagcloud ul {
-	list-style: none;
+.tag-cloud {
+	ul {
+		list-style: none;
+	}
+
+	li {
+		display: inline-block;
+	}
 }
 
-.tagcloud li {
-	display: inline-block;
-}
-
-.not-found.error404 .entry-content {
+.not-found .entry-content {
 	display: flex;
 	flex-wrap: wrap;
 	column-gap: 3.7%;
@@ -44,7 +46,7 @@
 		min-inline-size: 0;
 	}
 
-	> .widget:not(.widget_tag_cloud) {
+	> .widget:not(.tag-cloud) {
 		@media (width > 800px) {
 			flex-basis: 30.85%;
 		}

@@ -1,4 +1,4 @@
-#page {
+.site {
 	max-inline-size: 1000px;
 	margin: 2em auto;
 	background: var(--color-page);
@@ -8,24 +8,23 @@
 	}
 }
 
-#main {
+.columns {
 	display: grid;
 	grid-template-columns: var(--gutter) minmax(0, 1fr) var(--gutter);
 	padding-block-start: var(--space-flow);
 
 	@media (width > 800px) {
-		&:has(> #secondary) {
+		&:has(> .sidebar) {
 			grid-template-columns: var(--gutter) 58.4% 1fr 18.8% var(--gutter);
 		}
 	}
 }
 
-#primary,
-#secondary {
+.columns > * {
 	grid-column: 2;
 }
 
-#secondary {
+.sidebar {
 	@media (width > 800px) {
 		grid-column: 4;
 	}
@@ -36,17 +35,9 @@
 	margin-inline: auto;
 }
 
-#site-generator {
-	padding: 2.2em 0.5em;
+.site-footer {
+	padding-block: 2.2em;
 	border-block-start: 1px solid var(--color-border);
 	background: var(--color-panel);
-	color: var(--color-muted);
 	font-size: var(--text-small);
-	line-height: 2.2em;
-	text-align: center;
-
-	a {
-		color: #555;
-		font-weight: bold;
-	}
 }
