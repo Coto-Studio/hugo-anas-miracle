@@ -2,19 +2,23 @@
   name: Conscious
   date: 2007-05-02T16:09:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-  html: "<p>Very inspirational work, have a great vacation!</p>"
+  text: |-
+    Very inspirational work, have a great vacation!
 - id: 81
   name: Conscious
   date: 2007-05-02T21:09:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-  html: "<p>Very inspirational work, have a great vacation!</p>"
+  text: |-
+    Very inspirational work, have a great vacation!
 - id: 12
   name: Mcescobar1
   date: 2007-05-06T08:40:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-  html: "<p>Thank you! I am having a great time.</p>"
+  text: |-
+    Thank you! I am having a great time.
 - id: 82
   name: Mcescobar1
   date: 2007-05-06T13:40:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-  html: "<p>Thank you! I am having a great time.</p>"
+  text: |-
+    Thank you! I am having a great time.

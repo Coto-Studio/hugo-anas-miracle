@@ -2,38 +2,61 @@
   name: Johnfyounger
   date: 2011-10-04T05:22:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/2ab8348c71f9.jpg
-  html: "<p>Congratulations! Can’t wait to read it.</p>"
+  text: |-
+    Congratulations! Can’t wait to read it.
 - id: 121
   name: Derek
   date: 2011-11-21T14:23:00-05:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-  html: "<p>Just started reading the book. It’s so touching and gives me insight on my own adoption from El Salvador. It brings up&nbsp; a lot of emotions and questions I have about my own adoption. As I am reading I can&nbsp;relate to some of your emmotions and feelings growing up as an adoptee. Your family did an amazing job on the book.</p>"
+  text: |-
+    Just started reading the book. It’s so touching and gives me insight on my own adoption from El Salvador. It brings up  a lot of emotions and questions I have about my own adoption. As I am reading I can relate to some of your emmotions and feelings growing up as an adoptee. Your family did an amazing job on the book.
   replies:
     - id: 122
       name: Nelson de Witt
       date: 2011-11-21T15:54:17-05:00
       picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-      html: "<p>Derek,</p>\n<p>Great to gear from you again. I’m glad you are enjoying the book. If there is anything I can help you with please let me know.</p>\n<p>PS You may have noticed by now but you spell your name the same way as my brother!</p>\n<p>All the best</p>"
+      text: |-
+        Derek,
+
+        Great to gear from you again. I’m glad you are enjoying the book. If there is anything I can help you with please let me know.
+
+        PS You may have noticed by now but you spell your name the same way as my brother!
+
+        All the best
     - id: 123
       name: Nelson de Witt
       url: http://www.nelsondewitt.com
       date: 2011-11-21T15:55:00-05:00
       picture: https://static.anasmiracle.com/elsewhere/gravatar/929a07748f4a.jpg
-      html: "<p>Derek,</p>\n<p>Great to gear from you again. I’m glad you are enjoying the book. If there is anything I can help you with please let me know.</p>\n<p>PS You may have noticed by now but you spell your name the same way as my brother!</p>\n<p>All the best</p>"
+      text: |-
+        Derek,
+
+        Great to gear from you again. I’m glad you are enjoying the book. If there is anything I can help you with please let me know.
+
+        PS You may have noticed by now but you spell your name the same way as my brother!
+
+        All the best
       replies:
         - id: 127
           name: Derek
           date: 2011-11-28T14:54:00-05:00
           picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-          html: "<p>Nelson,</p>\n<p>Thanks for writing back, I am indeed enjoying the book and just admire how you handled the whole situation and find it amazing how your adoptive family and biological family have blended into one. I feel that is how it should be and Ihjope I can share a story of my own one day. Take care- Derek</p>"
+          text: |-
+            Nelson,
+
+            Thanks for writing back, I am indeed enjoying the book and just admire how you handled the whole situation and find it amazing how your adoptive family and biological family have blended into one. I feel that is how it should be and Ihjope I can share a story of my own one day. Take care- Derek
 - id: 124
   name: Meward44
   date: 2011-11-23T19:52:00-05:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/f06d9b8b445f.jpg
-  html: "<p>Hi Derek,</p>\n<p>So glad to know that the book is meaningful to you personally. It was a labor of loveon my part, bt I cou;d not have written it without the help of all the family members. It means a lot to me to know that other adoptees like you are reading it. It is nice that your name is the same as Nelson’s brother. Also the man who did the design work for the cover at the press has the same name Derek. Nice!&nbsp;&nbsp; Best to you,&nbsp; Margaret</p>"
+  text: |-
+    Hi Derek,
+
+    So glad to know that the book is meaningful to you personally. It was a labor of loveon my part, bt I cou;d not have written it without the help of all the family members. It means a lot to me to know that other adoptees like you are reading it. It is nice that your name is the same as Nelson’s brother. Also the man who did the design work for the cover at the press has the same name Derek. Nice!   Best to you,  Margaret
   replies:
     - id: 126
       name: Derek
       date: 2011-11-28T14:40:00-05:00
       picture: https://static.anasmiracle.com/elsewhere/gravatar/silhouette.jpg
-      html: "<p>Growing up in western Mass. I would dream and think about&nbsp; other adoptees&nbsp;such as myself and what their stories might&nbsp;be like. I hope that one day I will have a story of my own that I can share as well.&nbsp;I just want to say once again, that your book is so inspiring. -Derek</p>"
+      text: |-
+        Growing up in western Mass. I would dream and think about  other adoptees such as myself and what their stories might be like. I hope that one day I will have a story of my own that I can share as well. I just want to say once again, that your book is so inspiring. -Derek

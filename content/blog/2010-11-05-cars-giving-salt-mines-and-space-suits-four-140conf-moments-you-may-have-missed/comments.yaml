@@ -1,16 +1,19 @@
 - type: pingback
   name: "Tweets that mention Cars, giving, salt mines, and space suits, four #140conf moments you may have missed. | Ana's Miracle -- Topsy.com"
   url: http://topsy.com/www.anasmiracle.com/2010/11/cars-giving-salt-mines-and-space-suits-four-140conf-moments-you-may-have-missed/?utm_source=pingback&utm_campaign=L2
-  html: "Pingback: <a href=\"http://topsy.com/www.anasmiracle.com/2010/11/cars-giving-salt-mines-and-space-suits-four-140conf-moments-you-may-have-missed/?utm_source=pingback&amp;utm_campaign=L2\" class=\"url\" rel=\"ugc external nofollow\">Tweets that mention Cars, giving, salt mines, and space suits, four #140conf moments you may have missed. | Ana's Miracle -- Topsy.com</a>"
+  text: |-
+    Pingback: [Tweets that mention Cars, giving, salt mines, and space suits, four #140conf moments you may have missed. | Ana's Miracle -- Topsy.com](http://topsy.com/www.anasmiracle.com/2010/11/cars-giving-salt-mines-and-space-suits-four-140conf-moments-you-may-have-missed/?utm_source=pingback&utm_campaign=L2)
 - id: 98
   name: Anonymous
   date: 2010-11-07T00:52:00-04:00
   picture: https://static.anasmiracle.com/elsewhere/gravatar/e0cc2c20f6b4.jpg
-  html: "<p>Nelson, I’m so glad you shared your story both places, and I’m especially proud you shared your story in Hutchison. You touch so many lives every time you do. It was a special honor to get to spend some time with you before and after the event. I hope you enjoyed your look into the smalltown world of Kansas. </p>"
+  text: |-
+    Nelson, I’m so glad you shared your story both places, and I’m especially proud you shared your story in Hutchison. You touch so many lives every time you do. It was a special honor to get to spend some time with you before and after the event. I hope you enjoyed your look into the smalltown world of Kansas.
   replies:
     - id: 99
       name: Nelson de Witt
       url: http://www.nelsondewitt.com
       date: 2010-11-08T20:02:00-05:00
       picture: https://static.anasmiracle.com/elsewhere/gravatar/074379bdf4db.jpg
-      html: "<p>Becky thank you for having me! It was great seeing the midwest. Until this year I had never been west of the mississippi. Hutchinson was an amazing place. Thanks for showing us city folk what small town hospitality is all about!</p>"
+      text: |-
+        Becky thank you for having me! It was great seeing the midwest. Until this year I had never been west of the mississippi. Hutchinson was an amazing place. Thanks for showing us city folk what small town hospitality is all about!
