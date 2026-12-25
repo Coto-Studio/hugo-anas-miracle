@@ -1,0 +1,21 @@
+{{ $smallest := 8.0 }}
+{{ $largest := 22.0 }}
+{{ $tags := slice }}
+{{ range site.Taxonomies.tags }}
+	{{ $weight := math.Round (mul 100 (div (math.Log (add .Count 1)) (math.Log 10))) }}
+	{{ $first := (index .Pages.ByDate 0).Date.Unix }}
+	{{ $tags = $tags | append (dict "page" .Page "name" (lower .Page.Title) "count" .Count "weight" $weight "first" $first) }}
+{{ end }}
+{{ $tags = first 45 (sort (sort $tags "first") "count" "desc") }}
+{{ $weights := sort (apply $tags "index" "." "weight") }}
+{{ $lightest := index $weights 0 }}
+{{ $step := div (sub $largest $smallest) (sub (index (last 1 $weights) 0) $lightest) }}
+<section class="widget tag-cloud">
+	<h2>Tags</h2>
+	<ul role="list">
+		{{ range sort $tags "name" }}
+			{{ $size := add $smallest (mul $step (sub .weight $lightest)) }}
+			<li><a href="{{ .page.RelPermalink }}" style="font-size: {{ $size }}pt" aria-label="{{ .page.Title }} ({{ .count }} {{ cond (eq .count 1) "item" "items" }})">{{ .page.Title }}</a></li>
+		{{ end }}
+	</ul>
+</section>

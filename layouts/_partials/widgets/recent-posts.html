@@ -1,0 +1,8 @@
+<section class="widget">
+	<h2>Recent Posts</h2>
+	<ul>
+		{{ range first 10 (site.GetPage "/blog").RegularPages }}
+			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+		{{ end }}
+	</ul>
+</section>

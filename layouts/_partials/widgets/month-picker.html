@@ -1,0 +1,11 @@
+<section class="widget">
+	<h2>Archives</h2>
+	<p>Try looking in the monthly archives. 🙂</p>
+	<label class="visually-hidden" for="month">Archives</label>
+	<select id="month" onchange="if (this.value) location = this.value">
+		<option value="">Select Month</option>
+		{{ range partialCached "month-pages.html" "all" }}
+			<option value="{{ .RelPermalink }}">{{ .Title }}</option>
+		{{ end }}
+	</select>
+</section>

@@ -1,0 +1,8 @@
+<section class="widget">
+	<h2>Most Used Categories</h2>
+	<ul>
+		{{ range site.Taxonomies.categories.ByCount }}
+			<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }})</li>
+		{{ end }}
+	</ul>
+</section>

@@ -1,0 +1,15 @@
+{{ define "main" }}
+	<article>
+		<header class="entry-header">
+			<h1 class="entry-title">This is somewhat embarrassing, isn’t it?</h1>
+		</header>
+		<div class="entry-content">
+			<p>It seems we can’t find what you’re looking for. Perhaps searching, or one of the links below, can help.</p>
+			{{ partial "search-form.html" . }}
+			{{ partial "widgets/recent-posts.html" . }}
+			{{ partial "widgets/category-counts.html" . }}
+			{{ partial "widgets/month-picker.html" . }}
+			{{ partial "widgets/tag-cloud.html" . }}
+		</div>
+	</article>
+{{ end }}
