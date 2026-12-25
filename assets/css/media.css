@@ -1,0 +1,266 @@
+.alignleft {
+	display: inline;
+	float: left;
+	margin-right: 1.625em;
+}
+
+.alignright {
+	display: inline;
+	float: right;
+	margin-left: 1.625em;
+}
+
+.entry-content img,
+.comment-content img,
+.widget img {
+	max-width: 100%;
+}
+
+img[class*="align"],
+img[class*="wp-image-"],
+img[class*="attachment-"] {
+	height: auto;
+}
+
+img.size-full,
+img.size-large {
+	max-width: 97.5%;
+	height: auto;
+}
+
+img.alignleft,
+img.alignright {
+	margin-bottom: 1.625em;
+}
+
+p img,
+.wp-caption {
+	margin-top: 0.4em;
+}
+
+.wp-caption {
+	background: #eee;
+	margin-bottom: 1.625em;
+	max-width: calc(100% - 18px);
+	padding: 9px;
+}
+
+.wp-caption img {
+	display: block;
+	max-width: calc(100% - 14px);
+}
+
+.wp-caption .wp-caption-text {
+	color: #666;
+	font-family: Georgia, serif;
+	font-size: 12px;
+}
+
+.wp-caption .wp-caption-text {
+	margin-bottom: 0.6em;
+	padding: 10px 0 5px 40px;
+	position: relative;
+}
+
+.wp-caption .wp-caption-text:before {
+	color: #666;
+	content: '\2014';
+	font-size: 14px;
+	font-style: normal;
+	font-weight: bold;
+	margin-right: 5px;
+	position: absolute;
+	left: 10px;
+	top: 7px;
+}
+
+img[class*="align"],
+img[class*="wp-image-"] {
+	border: 1px solid #ddd;
+	padding: 6px;
+	max-width: calc(100% - 14px);
+}
+
+.wp-caption img {
+	border-color: #eee;
+}
+
+a:focus img[class*="align"],
+a:hover img[class*="align"],
+a:active img[class*="align"],
+a:focus img[class*="wp-image-"],
+a:hover img[class*="wp-image-"],
+a:active img[class*="wp-image-"] {
+	background: #eee;
+	border-color: #bbb;
+}
+
+.wp-caption a:focus img,
+.wp-caption a:active img,
+.wp-caption a:hover img {
+	background: #fff;
+	border-color: #ddd;
+}
+
+iframe,
+object {
+	max-width: 100%;
+}
+
+figure[class^="wp-block-"] {
+	margin-left: 0;
+	margin-right: 0;
+}
+
+[class^="wp-block-"] figcaption {
+	font-family: Georgia, serif;
+	font-size: 12px;
+}
+
+[class^="wp-block-"]:not(.wp-block-gallery) > figcaption {
+	color: #666;
+	margin-bottom: 1.625em;
+	max-width: calc(100% - 18px);
+	padding: 3px 0 5px 40px;
+	position: relative;
+	text-align: left;
+}
+
+[class^="wp-block-"]:not(.wp-block-gallery) > figcaption:before {
+	color: #666;
+	content: '\2014';
+	font-size: 14px;
+	font-style: normal;
+	font-weight: bold;
+	margin-right: 5px;
+	position: absolute;
+	left: 10px;
+	top: 0;
+}
+
+img:is([sizes=auto i],[sizes^="auto," i]) {
+	contain-intrinsic-size: 3000px 1500px;
+}
+
+html :where(img[class*=wp-image-]) {
+	height: auto;
+	max-width: 100%;
+}
+
+:where(figure) {
+	margin: 0 0 1em;
+}
+
+.wp-block-image>a,
+.wp-block-image>figure>a {
+	color: inherit;
+	display: inline-block;
+}
+
+.wp-block-image img {
+	box-sizing: border-box;
+	height: auto;
+	max-width: 100%;
+	vertical-align: bottom;
+}
+
+.wp-block-image[style*=border-radius] img,
+.wp-block-image[style*=border-radius]>a {
+	border-radius: inherit;
+}
+
+.wp-block-image .alignleft,
+.wp-block-image .alignright,
+.wp-block-image.alignleft,
+.wp-block-image.alignright {
+	display: table;
+}
+
+.wp-block-image .alignleft>figcaption,
+.wp-block-image .alignright>figcaption,
+.wp-block-image.alignleft>figcaption,
+.wp-block-image.alignright>figcaption {
+	caption-side: bottom;
+	display: table-caption;
+}
+
+.wp-block-image .alignleft {
+	float: left;
+	margin: .5em 1em .5em 0;
+}
+
+.wp-block-image .alignright {
+	float: right;
+	margin: .5em 0 .5em 1em;
+}
+
+.wp-block-image :where(figcaption) {
+	margin-bottom: 1em;
+	margin-top: .5em;
+}
+
+.wp-block-image figure {
+	margin: 0;
+}
+
+.wp-block-embed.alignleft,
+.wp-block-embed.alignright {
+	max-width: 360px;
+	width: 100%;
+}
+
+.wp-block-embed.alignleft .wp-block-embed__wrapper,
+.wp-block-embed.alignright .wp-block-embed__wrapper {
+	min-width: 280px;
+}
+
+.wp-block-embed {
+	overflow-wrap: break-word;
+}
+
+.wp-block-embed :where(figcaption) {
+	margin-bottom: 1em;
+	margin-top: .5em;
+}
+
+.wp-block-embed iframe {
+	max-width: 100%;
+}
+
+.wp-block-embed__wrapper {
+	position: relative;
+}
+
+.wp-embed-responsive .wp-has-aspect-ratio .wp-block-embed__wrapper:before {
+	content: "";
+	display: block;
+	padding-top: 50%;
+}
+
+.wp-embed-responsive .wp-has-aspect-ratio iframe {
+	bottom: 0;
+	height: 100%;
+	left: 0;
+	position: absolute;
+	right: 0;
+	top: 0;
+	width: 100%;
+}
+
+.wp-embed-responsive .wp-embed-aspect-16-9 .wp-block-embed__wrapper:before {
+	padding-top: 56.25%;
+}
+
+.wp-embed-responsive .wp-embed-aspect-4-3 .wp-block-embed__wrapper:before {
+	padding-top: 75%;
+}
+
+@media (max-width: 650px) {
+	.alignleft,
+	.alignright {
+		display: block;
+		float: none;
+		margin-left: 0;
+		margin-right: 0;
+	}
+}

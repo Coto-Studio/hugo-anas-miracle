@@ -1,0 +1,143 @@
+#branding hgroup {
+	margin: 0 7.6%;
+}
+
+input#s {
+	background: url(/images/search.png) no-repeat 5px 6px;
+	border-radius: 2px;
+	font-size: 14px;
+	height: 22px;
+	line-height: 1.2em;
+	padding: 4px 10px 4px 28px;
+}
+
+input#searchsubmit {
+	display: none;
+}
+
+#branding {
+	border-top: 2px solid #bbb;
+	padding-bottom: 10px;
+	position: relative;
+	z-index: 9999;
+}
+
+#site-title {
+	margin-right: 270px;
+	padding: 3.65625em 0 0;
+}
+
+#site-title a {
+	color: #111;
+	font-size: 30px;
+	font-weight: bold;
+	line-height: 36px;
+	text-decoration: none;
+}
+
+#site-title a:hover,
+#site-title a:focus,
+#site-title a:active {
+	color: #1982d1;
+}
+
+#branding img {
+	height: auto;
+	display: block;
+	width: 100%;
+}
+
+#branding #searchform {
+	position: absolute;
+	top: 3.8em;
+	right: 7.6%;
+	text-align: right;
+}
+
+#branding #s {
+	float: right;
+	width: 72px;
+	transition: width 400ms, background 400ms;
+}
+
+#branding #s:focus {
+	background-color: #f9f9f9;
+	width: 196px;
+}
+
+#branding #searchsubmit {
+	display: none;
+}
+
+#branding .only-search #searchform {
+	top: 5px;
+	z-index: 1;
+}
+
+#branding .only-search #s {
+	background-color: #666;
+	border-color: #000;
+	color: #222;
+}
+
+#branding .only-search #s,
+#branding .only-search #s:focus {
+	width: 85%;
+}
+
+#branding .only-search #s:focus {
+	background-color: #bbb;
+}
+
+#branding .with-image #searchform {
+	top: auto;
+	bottom: -27px;
+	max-width: 195px;
+	height: 32px;
+}
+
+.entry-content #s {
+	width: 75%;
+}
+
+.error404 #main #searchform {
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-width: 1px 0;
+	margin: 0 -8.9% 1.625em;
+	overflow: hidden;
+	padding: 1.625em 8.9%;
+}
+
+.error404 #main #s {
+	width: 95%;
+}
+
+#site-title {
+	position: absolute;
+	clip-path: inset(50%);
+}
+
+@media (max-width: 650px) {
+	#site-title a {
+		font-size: 24px;
+	}
+
+	#site-title {
+		padding: 5.30625em 0 0;
+	}
+
+	#site-title {
+		margin-right: 0;
+	}
+
+	#branding #searchform {
+		top: 1.625em !important;
+	}
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-width: 480px) {
+	#branding {
+		border-top: none;
+	}
+}

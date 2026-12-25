@@ -1,0 +1,122 @@
+#page {
+	margin: 2em auto;
+	max-width: 1000px;
+}
+
+#primary {
+	float: left;
+	margin: 0 -26.4% 0 0;
+	width: 100%;
+}
+
+#content {
+	margin: 0 34% 0 7.6%;
+	width: 58.4%;
+}
+
+#secondary {
+	float: right;
+	margin-right: 7.6%;
+	width: 18.8%;
+}
+
+.singular #primary {
+	margin: 0;
+}
+
+.singular #content {
+	margin: 0 7.6%;
+	position: relative;
+	width: auto;
+}
+
+.singular .entry-header,
+.singular .entry-content,
+.singular footer.entry-meta,
+.singular #comments-title {
+	margin: 0 auto;
+	width: 68.9%;
+}
+
+.error404 #primary {
+	float: none;
+	margin: 0;
+}
+
+.error404 #primary #content {
+	margin: 0 7.6%;
+	width: auto;
+}
+
+#page {
+	background: #fff;
+}
+
+#main {
+	clear: both;
+	padding: 1.625em 0 0;
+}
+
+#colophon {
+	clear: both;
+}
+
+#site-generator {
+	background: #f9f9f9;
+	border-top: 1px solid #ddd;
+	color: #666;
+	font-size: 12px;
+	line-height: 2.2em;
+	padding: 2.2em 0.5em;
+	text-align: center;
+}
+
+#site-generator a {
+	color: #555;
+	font-weight: bold;
+}
+
+body {
+	padding: 0;
+}
+
+body.custom-background {
+	background-image: url("https://static.anasmiracle.com/2011/02/Collages.jpg");
+	background-position: center center;
+	background-size: contain;
+	background-repeat: repeat;
+	background-attachment: fixed;
+}
+
+@media (max-width: 800px) {
+	#main #content {
+		margin: 0 7.6%;
+		width: auto;
+	}
+
+	#main #secondary {
+		float: none;
+		margin: 0 7.6%;
+		width: auto;
+	}
+
+	.singular .entry-header,
+	.singular .entry-content,
+	.singular footer.entry-meta,
+	.singular #comments-title {
+		width: 100%;
+	}
+}
+
+@media (max-width: 650px) {
+	body,
+	input {
+		font-size: 13px;
+	}
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-width: 480px) {
+	#page {
+		margin-top: 0;
+	}
+}
