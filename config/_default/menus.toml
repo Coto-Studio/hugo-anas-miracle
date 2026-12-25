@@ -1,0 +1,33 @@
+[[main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+
+[[main]]
+  name = "Our Story"
+  pageRef = "/the-story"
+  weight = 20
+
+[[main]]
+  name = "Meet the Family"
+  pageRef = "/about-us"
+  weight = 30
+
+[[main]]
+  name = "Our Blog"
+  pageRef = "/blog"
+  weight = 40
+
+[[main]]
+  name = "Margaret’s Book"
+  url = "https://missingmila.com"
+  weight = 50
+  [main.params]
+    tooltip = "Missing Mila, Finding Family"
+
+[[main]]
+  name = "Nelson’s Film"
+  url = "https://identifyingnelson.com"
+  weight = 60
+  [main.params]
+    tooltip = "Identifying Nelson/Buscando A Roberto"

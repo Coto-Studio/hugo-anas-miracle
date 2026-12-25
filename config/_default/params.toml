@@ -1,0 +1,7 @@
+tagline = "A journey to reunite."
+description = "The family blog of Ana's Miracle, newest posts first."
+
+[headerImage]
+  src = "https://static.anasmiracle.com/2012/06/cropped-368401749_24c55c1344_o1-e1417706481940.jpg"
+  width = 940
+  height = 198

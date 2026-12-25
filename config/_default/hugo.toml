@@ -1,0 +1,47 @@
+title = "Ana's Miracle"
+locale = "en-US"
+timeZone = "America/New_York"
+enableRobotsTXT = true
+disableHugoGeneratorInject = true
+disableKinds = ["rss", "taxonomy"]
+
+[pagination]
+  pagerSize = 10
+  disableAliases = true
+
+[taxonomies]
+  author = "authors"
+  category = "categories"
+  tag = "tags"
+
+[permalinks.page]
+  blog = "/blog/:year/:month/:day/:slug/"
+
+[permalinks.term]
+  authors = "/blog/author/:contentbasename/"
+  categories = "/blog/category/:contentbasename/"
+  tags = "/blog/tag/:contentbasename/"
+
+[[cascade]]
+  [cascade.build]
+    publishResources = false
+
+[mediaTypes."text/x-httpd-conf"]
+  suffixes = ["conf"]
+
+[outputFormats.feed]
+  mediaType = "application/rss+xml"
+  path = "feed"
+  baseName = "index"
+
+[outputFormats.feedserver]
+  mediaType = "text/x-httpd-conf"
+  path = "feed"
+  baseName = "httpd"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "feed", "feedserver"]
+  section = ["html"]
+  term = ["html"]

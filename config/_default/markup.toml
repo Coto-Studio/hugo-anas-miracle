@@ -1,0 +1,9 @@
+[goldmark]
+  [goldmark.extensions]
+    linkify = false
+    [goldmark.extensions.typographer]
+      disable = true
+  [goldmark.parser]
+    autoHeadingID = false
+  [goldmark.renderer]
+    unsafe = true
