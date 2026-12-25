@@ -1,0 +1,21 @@
+{{ $title := partial "title.html" . }}
+{{ $kind := partial "page-kind.html" . }}
+{{ $url := .Permalink }}
+{{ if gt (partial "page-number.html" .) 1 }}
+	{{ $url = (partial "paginator.html" .).URL | absURL }}
+{{ end }}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ partial "description.html" . }}">
+{{ if in (slice "page" "post") $kind }}
+	<link rel="canonical" href="{{ $url }}">
+{{ end }}
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }} » Feed" href="{{ "feed/" | relURL }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:type" content="{{ cond (eq $kind "post") "article" "website" }}">
+<meta property="og:url" content="{{ $url }}">
+{{ partial "stylesheet.html" . }}
+{{ with site.Params.analytics }}
+	{{ partial "analytics.html" . }}
+{{ end }}

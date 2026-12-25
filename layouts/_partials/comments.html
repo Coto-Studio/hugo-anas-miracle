@@ -1,0 +1,13 @@
+{{ with .Resources.Get "comments.yaml" }}
+	{{ $comments := . | transform.Unmarshal }}
+	{{ $count := partial "comment-count.html" $comments }}
+	<section class="comments" aria-labelledby="comments-title">
+		<h2 id="comments-title">{{ if eq $count 1 }}One thought{{ else }}{{ $count }} thoughts{{ end }} on “<span>{{ partial "heading.html" $ }}</span>”</h2>
+		<ol class="comment-list">
+			{{ range $comments }}
+				{{ partial "comment.html" (dict "comment" . "page" $ "pictureSize" 68) }}
+			{{ end }}
+		</ol>
+		<p class="comments-closed">Comments are closed.</p>
+	</section>
+{{ end }}

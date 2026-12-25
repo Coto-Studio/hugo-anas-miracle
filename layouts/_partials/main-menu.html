@@ -1,0 +1,8 @@
+<nav class="main-menu" aria-label="Main menu">
+	<h2 class="visually-hidden">Main menu</h2>
+	<ul>
+		{{ range site.Menus.main }}
+			<li><a href="{{ .URL }}"{{ with .Params.tooltip }} title="{{ . }}"{{ end }}{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+		{{ end }}
+	</ul>
+</nav>

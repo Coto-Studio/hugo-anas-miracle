@@ -1,0 +1,7 @@
+{{ with .Params.headerImage }}
+	<img src="{{ . }}" alt="{{ site.Title }}" fetchpriority="high">
+{{ else }}
+	{{ with site.Params.headerImage }}
+		<img src="{{ .src }}" alt="{{ site.Title }}" width="{{ .width }}" height="{{ .height }}" fetchpriority="high">
+	{{ end }}
+{{ end }}

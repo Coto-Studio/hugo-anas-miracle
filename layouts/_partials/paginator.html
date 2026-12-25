@@ -1,0 +1,7 @@
+{{ $posts := .RegularPages }}
+{{ if eq .Type "month" }}
+	{{ range where (partialCached "months.html" "all") "Key" .Title }}
+		{{ $posts = .Pages }}
+	{{ end }}
+{{ end }}
+{{ return (.Paginate $posts) }}

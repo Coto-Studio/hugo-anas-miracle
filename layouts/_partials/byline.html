@@ -1,0 +1,1 @@
+<p class="entry-meta">Posted on <a href="{{ .RelPermalink }}" title="{{ .Date.Format "3:04 pm" }}" rel="bookmark"><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "January 2, 2006" }}</time></a>{{ range .GetTerms "authors" }} <span>by {{ partial "author-link.html" . }}</span>{{ end }}</p>

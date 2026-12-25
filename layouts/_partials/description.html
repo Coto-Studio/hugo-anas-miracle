@@ -1,0 +1,24 @@
+{{ $description := .Description }}
+{{ if not $description }}
+	{{ if eq .Kind "404" }}
+		{{ $description = "There is no page at this address." }}
+	{{ else if eq .Type "month" }}
+		{{ $description = printf "Posts on %s from %s." site.Title .Title }}
+	{{ else if eq .Type "authors" }}
+		{{ $description = printf "Posts on %s by %s." site.Title .Title }}
+	{{ else if eq .Type "categories" }}
+		{{ $description = printf "Posts on %s about %s." site.Title .Title }}
+	{{ else if eq .Type "tags" }}
+		{{ $description = printf "Posts on %s tagged %s." site.Title .Title }}
+	{{ else if eq (partial "page-kind.html" .) "list" }}
+		{{ $description = site.Params.description }}
+	{{ else }}
+		{{ $description = partial "opening-text.html" . }}
+	{{ end }}
+{{ end }}
+{{ with partial "page-number.html" . }}
+	{{ if gt . 1 }}
+		{{ $description = printf "%s Page %d." $description . }}
+	{{ end }}
+{{ end }}
+{{ return $description }}

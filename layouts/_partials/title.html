@@ -1,0 +1,18 @@
+{{ $name := partial "heading.html" . | plainify | htmlUnescape }}
+{{ if eq .Kind "404" }}
+	{{ $name = "Page not found" }}
+{{ else if eq .Type "authors" }}
+	{{ $name = path.Base .Path }}
+{{ else if eq .Type "month" }}
+	{{ $name = .Date.Format "January | 2006" }}
+{{ end }}
+{{ $title := printf "%s | %s" $name site.Title }}
+{{ if .IsHome }}
+	{{ $title = site.Title }}
+{{ end }}
+{{ with partial "page-number.html" . }}
+	{{ if gt . 1 }}
+		{{ $title = printf "%s | Page %d" $title . }}
+	{{ end }}
+{{ end }}
+{{ return $title }}

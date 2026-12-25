@@ -1,0 +1,5 @@
+<nav class="post-nav" aria-label="Post navigation">
+	<h3 class="visually-hidden">Post navigation</h3>
+	{{ with .PrevInSection }}<span class="older"><a href="{{ .RelPermalink }}" rel="prev"><span aria-hidden="true">←</span> Previous</a></span>{{ end }}
+	{{ with .NextInSection }}<span class="newer"><a href="{{ .RelPermalink }}" rel="next">Next <span aria-hidden="true">→</span></a></span>{{ end }}
+</nav>

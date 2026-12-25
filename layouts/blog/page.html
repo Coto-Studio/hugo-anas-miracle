@@ -1,0 +1,19 @@
+{{ define "main" }}
+	{{ partial "post-nav.html" . }}
+	<article class="entry">
+		<header class="entry-header">
+			<h1 class="entry-title">{{ partial "heading.html" . }}</h1>
+			{{ partial "byline.html" . }}
+		</header>
+		<div class="entry-content">
+			{{ partial "body.html" (dict "page" . "isFirst" true) }}
+		</div>
+		<footer class="entry-meta">
+			{{ partial "post-details.html" . }}
+			{{ with index (.GetTerms "authors") 0 }}
+				{{ partial "author-box.html" (dict "author" . "size" 68 "isPost" true) }}
+			{{ end }}
+		</footer>
+	</article>
+	{{ partial "comments.html" . }}
+{{ end }}

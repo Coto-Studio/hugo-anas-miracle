@@ -1,0 +1,4 @@
+<p>This entry was posted
+	{{- with .GetTerms "categories" }} in {{ partial "term-links.html" . }}{{ end }}
+	{{- with .GetTerms "tags" }} and tagged {{ partial "term-links.html" . }}{{ end }}
+	{{- range .GetTerms "authors" }} by {{ partial "author-link.html" . }}{{ end }}. Bookmark the <a href="{{ .Permalink }}" rel="bookmark">permalink</a>.</p>

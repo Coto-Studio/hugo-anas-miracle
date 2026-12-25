@@ -1,0 +1,8 @@
+{{ $text := .Plain }}
+{{ range findRE `(?s)<p[ >].*?</p>` .Content }}
+	{{ with . | plainify | htmlUnescape | strings.TrimSpace }}
+		{{ $text = . }}
+		{{ break }}
+	{{ end }}
+{{ end }}
+{{ return ($text | strings.ReplaceRE `[\s\x{a0}]+` " " | truncate 154 "…" | htmlUnescape | strings.ReplaceRE `[.,;:]…$` "…") }}

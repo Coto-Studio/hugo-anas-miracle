@@ -1,0 +1,7 @@
+{{ $count := len . }}
+{{ range . }}
+	{{ with .replies }}
+		{{ $count = add $count (partial "comment-count.html" .) }}
+	{{ end }}
+{{ end }}
+{{ return $count }}

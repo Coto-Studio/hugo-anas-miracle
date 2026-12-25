@@ -1,0 +1,5 @@
+{{ $body := strings.ReplaceRE `<img\s` `<img loading="lazy" ` .page.Content }}
+{{ if .isFirst }}
+	{{ $body = strings.Replace $body `<img loading="lazy" ` `<img ` 1 }}
+{{ end }}
+{{ $body | safeHTML }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+	<article class="entry">
+		<header class="entry-header">
+			<h1 class="entry-title">{{ partial "heading.html" . }}</h1>
+		</header>
+		<div class="entry-content">
+			{{ partial "body.html" (dict "page" . "isFirst" true) }}
+		</div>
+	</article>
+	{{ partial "comments.html" . }}
+{{ end }}

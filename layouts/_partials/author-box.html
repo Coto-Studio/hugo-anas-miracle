@@ -1,0 +1,16 @@
+{{ $size := .size }}
+{{ $isPost := .isPost }}
+{{ with .author }}
+	{{ if .RawContent }}
+		<section class="author-box">
+			<img src="{{ .Params.picture }}" alt="" width="{{ $size }}" height="{{ $size }}"{{ if $isPost }} loading="lazy"{{ end }}>
+			<div>
+				<h2>About {{ .Title }}</h2>
+				<p>{{ .RenderString (dict "display" "inline") .RawContent }}</p>
+				{{ if $isPost }}
+					<p><a href="{{ .RelPermalink }}" rel="author">View all posts by {{ .Title }} <span aria-hidden="true">→</span></a></p>
+				{{ end }}
+			</div>
+		</section>
+	{{ end }}
+{{ end }}

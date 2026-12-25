@@ -1,0 +1,29 @@
+{{ $page := .page }}
+{{ $pictureSize := .pictureSize }}
+{{ with .comment }}
+	{{ if eq .type "pingback" }}
+		<li>
+			<p>{{ if .url }}Pingback: <a href="{{ .url }}" rel="nofollow">{{ .name }}</a>{{ else }}{{ .html | safeHTML }}{{ end }}</p>
+		</li>
+	{{ else }}
+		{{ $date := time.AsTime .date }}
+		<li class="comment" id="comment-{{ .id }}">
+			<article>
+				<header class="comment-meta">
+					<img class="avatar" src="{{ .picture }}" alt="" width="{{ $pictureSize }}" height="{{ $pictureSize }}" loading="lazy">
+					<span class="comment-author">{{ if .url }}<a href="{{ .url }}" rel="nofollow">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span> on <a href="{{ $page.RelPermalink }}#comment-{{ .id }}"><time datetime="{{ $date.Format "2006-01-02T15:04:05-07:00" }}">{{ $date.Format "January 2, 2006 at 3:04 pm" }}</time></a> said:
+				</header>
+				<div class="comment-content">
+					{{ .html | safeHTML }}
+				</div>
+			</article>
+			{{ with .replies }}
+				<ol class="children">
+					{{ range . }}
+						{{ partial "comment.html" (dict "comment" . "page" $page "pictureSize" 39) }}
+					{{ end }}
+				</ol>
+			{{ end }}
+		</li>
+	{{ end }}
+{{ end }}

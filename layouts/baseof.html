@@ -1,0 +1,22 @@
+{{ $bodyClass := partial "body-class.html" . -}}
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+	{{ partial "head.html" . }}
+</head>
+<body{{ if $bodyClass }} class="{{ $bodyClass }}"{{ end }}>
+	<a class="skip-link" href="#content">Skip to primary content</a>
+	<div class="site">
+		{{ partial "site-header.html" . }}
+		<div class="columns">
+			<main id="content">
+				{{ block "main" . }}{{ end }}
+			</main>
+			{{ if eq (partial "page-kind.html" .) "list" }}
+				{{ partial "sidebar.html" . }}
+			{{ end }}
+		</div>
+		<footer class="site-footer"></footer>
+	</div>
+</body>
+</html>

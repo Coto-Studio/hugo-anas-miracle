@@ -1,0 +1,4 @@
+{{ $options := dict "minify" true "externals" (slice "/images/*") }}
+{{ with resources.Get "css/main.css" | css.Build $options | fingerprint }}
+	<link rel="stylesheet" href="{{ .RelPermalink }}">
+{{ end }}

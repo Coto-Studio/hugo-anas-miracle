@@ -1,0 +1,9 @@
+{{ $kind := "page" }}
+{{ if eq .Kind "404" }}
+	{{ $kind = "not-found" }}
+{{ else if or (eq .Kind "term") (and .IsSection (eq .Section "blog")) }}
+	{{ $kind = "list" }}
+{{ else if eq .Section "blog" }}
+	{{ $kind = "post" }}
+{{ end }}
+{{ return $kind }}

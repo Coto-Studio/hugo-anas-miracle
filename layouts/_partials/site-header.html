@@ -1,0 +1,9 @@
+<header class="site-header">
+	<div class="visually-hidden">
+		<p><a href="{{ "/" | relURL }}" rel="home">{{ site.Title }}</a></p>
+		<p>{{ site.Params.tagline }}</p>
+	</div>
+	<a href="{{ "/" | relURL }}" rel="home">{{ partial "header-image.html" . }}</a>
+	{{ partial "search-form.html" . }}
+	{{ partial "main-menu.html" . }}
+</header>

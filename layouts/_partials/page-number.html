@@ -1,0 +1,5 @@
+{{ $number := 1 }}
+{{ if eq (partial "page-kind.html" .) "list" }}
+	{{ $number = (partial "paginator.html" .).PageNumber }}
+{{ end }}
+{{ return $number }}
