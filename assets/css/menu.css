@@ -1,58 +1,46 @@
-#access div {
-	margin: 0 7.6%;
-}
-
 #access {
+	grid-area: 2 / 1;
+	margin-block-end: 6px;
 	background: linear-gradient(#252525, #0a0a0a);
-	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
-	clear: both;
-	display: block;
-	float: left;
-	margin: 0 auto 6px;
-	width: 100%;
-}
+	box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
 
-#access ul {
-	font-size: 13px;
-	list-style: none;
-	margin: 0 0 0 -0.8125em;
-	padding-left: 0;
-}
+	div {
+		margin-inline: var(--gutter);
+		padding-inline-end: 205px;
 
-#access li {
-	float: left;
-	position: relative;
-}
-
-#access a {
-	color: #eee;
-	display: block;
-	line-height: 3.333em;
-	padding: 0 1.2125em;
-	text-decoration: none;
-}
-
-#access li:hover > a,
-#access a:focus {
-	background: linear-gradient(#f9f9f9, #e5e5e5);
-	color: #373737;
-}
-
-#access .current-menu-item > a,
-#access .current_page_item > a {
-	font-weight: bold;
-}
-
-#branding .only-search + #access div {
-	padding-right: 205px;
-}
-
-@media (max-width: 650px) {
-	#access ul {
-		font-size: 12px;
+		@media (width <= 650px) {
+			padding-inline-end: 0;
+		}
 	}
 
-	#branding .only-search + #access div {
-		padding-right: 0;
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		margin-block-end: 0;
+		margin-inline-start: -0.8125em;
+		font-size: var(--text-compact);
+		list-style: none;
+
+		@media (width <= 650px) {
+			font-size: var(--text-small);
+		}
+	}
+
+	a {
+		display: block;
+		padding-inline: 1.2125em;
+		color: #eee;
+		line-height: 3.333em;
+		text-decoration: none;
+	}
+
+	li:hover > a,
+	a:focus {
+		background: linear-gradient(#f9f9f9, #e5e5e5);
+		color: var(--color-text);
+	}
+
+	:is(.current-menu-item, .current_page_item) > a {
+		font-weight: bold;
 	}
 }

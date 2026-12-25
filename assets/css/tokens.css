@@ -1,0 +1,32 @@
+:root {
+	--color-canvas: #e2e2e2;
+	--color-page: #fff;
+	--color-panel: #f9f9f9;
+	--color-frame: #eee;
+	--color-border: #ddd;
+	--color-text: #373737;
+	--color-heading: #000;
+	--color-title: #222;
+	--color-muted: #666;
+	--color-link: #1982d1;
+
+	--font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	--font-serif: Georgia, "Bitstream Charter", serif;
+	--font-caption: Georgia, serif;
+
+	--text-label: 10px;
+	--text-small: 12px;
+	--text-compact: 13px;
+	--text-medium: 14px;
+	--text-regular: 15px;
+	--text-large: 24px;
+
+	--space-flow: 1.625em;
+	--gutter: 7.6%;
+	--measure: 68.9%;
+	--radius: 3px;
+
+	@media (width <= 800px) {
+		--measure: 100%;
+	}
+}
