@@ -13,7 +13,7 @@ tags:
 aliases:
   - /2010/12/return-to-el-salvador-exporting-americanism/
 ---
-{{< picture src="https://static.anasmiracle.com/2010/12/IMG_1091-150x150.jpg" width="150" height="150" align="left" link="https://static.anasmiracle.com/2010/12/IMG_1091.jpg" >}}“Welcome to San Salvador,” says my cousin as we reach the city limits.
+{{< picture src="https://static.anasmiracle.com/2010/12/IMG_1091-150x150.jpg" alt="A man smiling at a laptop during a video call" width="150" height="150" align="left" link="https://static.anasmiracle.com/2010/12/IMG_1091.jpg" >}}“Welcome to San Salvador,” says my cousin as we reach the city limits.
 
 “Now, roll up your windows.”
 

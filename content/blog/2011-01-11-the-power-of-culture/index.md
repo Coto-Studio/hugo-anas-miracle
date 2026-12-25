@@ -13,7 +13,7 @@ tags:
 aliases:
   - /2011/01/the-power-of-culture/
 ---
-{{< picture src="https://static.anasmiracle.com/2011/01/IMG_1955-1024x682.jpg" width="640" height="426" align="left" link="https://static.anasmiracle.com/2011/01/IMG_1955.jpg" >}}During my life I’ve been exposed to many different cultures. I’ve been very fortunate to have lived and traveled to countries all over the world. This has been extremely fascinating because its given me insight into how people all over experience life.
+{{< picture src="https://static.anasmiracle.com/2011/01/IMG_1955-1024x682.jpg" alt="Three girls by a doorway, one with her hands in mid-gesture and one covering her mouth as she faces the camera" width="640" height="426" align="left" link="https://static.anasmiracle.com/2011/01/IMG_1955.jpg" >}}During my life I’ve been exposed to many different cultures. I’ve been very fortunate to have lived and traveled to countries all over the world. This has been extremely fascinating because its given me insight into how people all over experience life.
 
 The more I travel, the more I realize how powerful culture is and how much it defines us. It influences us in so many ways that we are not even aware of. I think cultural differences only become apparent when you are constantly being exposed to people in different countries, states and regions. You get to see the differences between the way they talk, dress, interact and even drive. Some of these differences are easy to spot but most are often so subtle that we don’t even realize it is culture.
 

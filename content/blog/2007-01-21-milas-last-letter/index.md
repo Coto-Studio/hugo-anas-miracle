@@ -50,7 +50,7 @@ A letter to her mother, Mama Chila, by Ana Milagro:
 >
 > I sent you photos of the baby. His name is Roberto Alfredo. Tell the kids that he is their little brother. I trust god that they meet him soon. Tell me what Eva says about her father, if she misses him, if she still remembers me. I am fine although I had some problems because of the childbirth but it was nothing serious. The baby looks like Eva.
 >
-> {{< captioned-picture src="https://static.anasmiracle.com/2007/01/dc57nqtx_41s5tw2z-300x228.jpg" width="300" height="228" align="none" title="Baby Roberto" link="https://static.anasmiracle.com/2007/01/dc57nqtx_41s5tw2z.jpg" >}}Nelson/Roberto and an older cousin{{< /captioned-picture >}}
+> {{< captioned-picture src="https://static.anasmiracle.com/2007/01/dc57nqtx_41s5tw2z-300x228.jpg" alt="A baby propped up on a white blanket, with a small boy in a tank top beside him" width="300" height="228" align="none" title="Baby Roberto" link="https://static.anasmiracle.com/2007/01/dc57nqtx_41s5tw2z.jpg" >}}Nelson/Roberto and an older cousin{{< /captioned-picture >}}
 >
 > I will see if I can send you money monthly so tell me what you need and how much money you spend. I sent you some things inside of the suitcase. If you need the suitcase then take it, if not send it to me because I need it.
 >

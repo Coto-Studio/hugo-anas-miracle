@@ -13,7 +13,7 @@ tags:
 aliases:
   - /2011/01/growing-up-without-culture/
 ---
-{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/98816179_58be5ea1e5_m.jpg" width="240" height="160" align="left" link="http://www.flickr.com/photos/mcescobar1/98816179/in/set-72057594062852608/" >}}A couple weeks ago I was talking to some students in a college class. I asked them to guess what my background was. One girl raised her hand and said “Latino.” Then I asked the group to guess again, but this time I told them to base their answer on the way I dressed and talked. Someone else raised his hand and said “white.”
+{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/98816179_58be5ea1e5_m.jpg" alt="A dark-haired man and a man with a gray beard, side by side under a thatched roof, dated December 22, 1997" width="240" height="160" align="left" link="http://www.flickr.com/photos/mcescobar1/98816179/in/set-72057594062852608/" >}}A couple weeks ago I was talking to some students in a college class. I asked them to guess what my background was. One girl raised her hand and said “Latino.” Then I asked the group to guess again, but this time I told them to base their answer on the way I dressed and talked. Someone else raised his hand and said “white.”
 
 I then asked: “So what am I?”
 

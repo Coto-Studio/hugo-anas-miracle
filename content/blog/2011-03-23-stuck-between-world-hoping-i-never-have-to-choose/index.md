@@ -16,7 +16,7 @@ tags:
 aliases:
   - /2011/03/stuck-between-world-hoping-i-never-have-to-choose/
 ---
-{{< picture src="https://static.anasmiracle.com/2011/03/IMG_2577-200x300.jpg" width="200" height="300" align="left" link="https://static.anasmiracle.com/2011/03/IMG_2577.jpg" >}}It’s my last night in Panama. My birth father and I are sitting at the dining room table eating dinner. My stepmother and sister are away, so it’s just us. As we finish, he looks at me and asks:
+{{< picture src="https://static.anasmiracle.com/2011/03/IMG_2577-200x300.jpg" alt="A man sitting in the open back of a car, typing on a laptop" width="200" height="300" align="left" link="https://static.anasmiracle.com/2011/03/IMG_2577.jpg" >}}It’s my last night in Panama. My birth father and I are sitting at the dining room table eating dinner. My stepmother and sister are away, so it’s just us. As we finish, he looks at me and asks:
 
 “So, are you Nelson or Roberto?”
 

@@ -15,7 +15,7 @@ tags:
 aliases:
   - /2011/05/a-waiting-game/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2011/04/IMG_0675-235x300.jpg" width="235" height="300" align="left" title="Margaret & Tom relaxing in Florida after finishing the page proofs." link="https://static.anasmiracle.com/2011/04/IMG_0675.jpg" >}}Margaret & Tom relaxing in Florida{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2011/04/IMG_0675-235x300.jpg" alt="A man and a woman in white caps and sandals, sitting on a wooden railing among trees" width="235" height="300" align="left" title="Margaret & Tom relaxing in Florida after finishing the page proofs." link="https://static.anasmiracle.com/2011/04/IMG_0675.jpg" >}}Margaret & Tom relaxing in Florida{{< /captioned-picture >}}
 
 A year ago in May, I was thrilled to learn that the University of Texas Press had decided to publish my book about our story in their Louann Atkins Temple Women and Culture series.   Last summer I got the manuscript into final form. The book was shortened slightly while I formatted it in a certain way for the editing process.  Nelson was a huge help to me, as I also needed to scan some family photos to a high standard so that they could be included in the book.
 

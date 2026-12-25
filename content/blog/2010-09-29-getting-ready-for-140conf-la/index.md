@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2010/09/getting-ready-for-140conf-la/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2010/09/5034659394_245f8c1214_b1-300x199.jpg" width="300" height="199" align="left" link="http://techcrunch.com/2010/09/28/chamillionaire-is-here/" >}}Chamillionaire at TC Disrupt{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2010/09/5034659394_245f8c1214_b1-300x199.jpg" alt="Chamillionaire talking with another man on stage, both seated on low white chairs" width="300" height="199" align="left" link="http://techcrunch.com/2010/09/28/chamillionaire-is-here/" >}}Chamillionaire at TC Disrupt{{< /captioned-picture >}}
 
 It’s been very busy around here lately. Two weeks ago I spoke at the [#140conf in Boston](/blog/2010/09/17/speaking-at-140conf-boston-thank-you-everyone-for-your-support/) which was a lot of fun. That same day we launched [our film project on kickstarter](/blog/2010/09/14/financing-the-dream-using-kickstarter-to-make-it-a-reality/). There has also been a lot going on behind the scenes as we prepare for the next event, #140conf LA.
 

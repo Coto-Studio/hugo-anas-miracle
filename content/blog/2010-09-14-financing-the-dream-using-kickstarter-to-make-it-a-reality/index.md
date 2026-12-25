@@ -12,7 +12,7 @@ tags:
 aliases:
   - /2010/09/financing-the-dream-using-kickstarter-to-make-it-a-reality/
 ---
-## {{< picture src="https://static.anasmiracle.com/2010/09/Kickstarter-logo-300x144.jpg" width="300" height="144" align="left" link="https://static.anasmiracle.com/2010/09/Kickstarter-logo.jpeg" >}}Exploring Our Options
+## {{< picture src="https://static.anasmiracle.com/2010/09/Kickstarter-logo-300x144.jpg" alt="Kickstarter logo" width="300" height="144" align="left" link="https://static.anasmiracle.com/2010/09/Kickstarter-logo.jpeg" >}}Exploring Our Options
 
 Making a documentary is no small task, both financially and work wise. It was clear from the start that this project would require a capital investment if it was going to reach the level John and I dreamt of. While the price of video equipment continues to fall, it is still out of reach for most people. Since neither John nor I are independently wealthy, we were going to need to find a way to raise some money. But, where to look?
 

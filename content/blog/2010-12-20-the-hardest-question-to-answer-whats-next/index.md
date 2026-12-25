@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2010/12/the-hardest-question-to-answer-whats-next/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2010/12/Screen-shot-2010-11-12-at-2.35.41-PM-300x93.png" width="300" height="93" align="left" link="https://static.anasmiracle.com/2010/12/Screen-shot-2010-11-12-at-2.35.41-PM.png" >}}Funding Graph{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2010/12/Screen-shot-2010-11-12-at-2.35.41-PM-300x93.png" alt="Line graph of pledges: a slow rise from September 14, then a steep climb to the $15,000 goal in November" width="300" height="93" align="left" link="https://static.anasmiracle.com/2010/12/Screen-shot-2010-11-12-at-2.35.41-PM.png" >}}Funding Graph{{< /captioned-picture >}}
 
 After an amazing ending to our Kickstarter project, people have been asking me “What’s next?”.
 

@@ -20,7 +20,7 @@ aliases:
 ---
 **Update: This was originally [posted April 5th, on Kickstarter](http://www.kickstarter.com/projects/identifyingnelson/identifying-nelson-buscando-a-roberto/posts/66682) but since not everyone gets those updates I’m reposting it here.**
 
-{{< captioned-picture src="https://static.anasmiracle.com/2011/04/IMG_6084-200x300.jpg" width="200" height="300" align="left" link="https://static.anasmiracle.com/2011/04/IMG_6084.jpg" >}}John Films/Directs an interview{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2011/04/IMG_6084-200x300.jpg" alt="A man sitting behind a video camera on a tripod, looking through the viewfinder" width="200" height="300" align="left" link="https://static.anasmiracle.com/2011/04/IMG_6084.jpg" >}}John Films/Directs an interview{{< /captioned-picture >}}
 
 Wow, what an amazing week. When John and I first started this project we had no idea what to expect. In fact, after completing kickstarter in the Fall, we debated a lot about the best way to start this project. Then about a month and a half ago I received an email from Pro-Busqueda telling me about the Day of The Disappeared in March. John and I weren’t sure what to expect but we knew we had to be there.
 
