@@ -40,6 +40,6 @@ I want to thank everyone who has read my words over the past couple years. Writi
 
 > “Losing ones family obliges us to find our family. Not always the family that is our blood but the family that can become our blood” ~ Sean Connery in Finding Forester
 
-{{< new-window href="http://www.missingmila.com" title="Missing Mila, Finding Family" paragraph="true" >}}Missing Mila, Finding Family: An International Adoption in the Shadow of the Salvadoran Civil War.{{< /new-window >}}
+{{< new-window href="http://www.missingmila.com" title="Missing Mila, Finding Family" >}}Missing Mila, Finding Family: An International Adoption in the Shadow of the Salvadoran Civil War.{{< /new-window >}}
 
-{{< new-window href="http://www.identifyingnelson.com" title="Identifying Nelson/Buscando A Roberto" paragraph="true" >}}Identifying Nelson/Buscando A Roberto{{< /new-window >}}
+{{< new-window href="http://www.identifyingnelson.com" title="Identifying Nelson/Buscando A Roberto" >}}Identifying Nelson/Buscando A Roberto{{< /new-window >}}

@@ -14,3 +14,4 @@ bun run check
 - `/feed/httpd.conf` is part of the built site. It makes the web server answer `/feed/` with `index.xml`.
 - A page shows its comments when there is a `comments.yaml` beside it.
 - Content is Markdown. What Markdown cannot say is a shortcode in `layouts/_shortcodes/`, or a class written under a paragraph or after a heading, such as `{.indented}`.
+- A picture, video or new-window link on a line of its own, with a blank line before and after, gets a paragraph around it.

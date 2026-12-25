@@ -1,11 +1,35 @@
 {{- $class := slice -}}
-{{- with .Get "align" }}{{ $class = $class | append (printf "align%s" .) }}{{ else }}{{ if ne (.Get "frame") "false" }}{{ $class = $class | append "framed" }}{{ end }}{{ end -}}
-{{- with .Get "float" }}{{ $class = $class | append (printf "float-%s" .) }}{{ end -}}
-{{- with .Get "class" }}{{ $class = $class | append (split . " ") }}{{ end -}}
-{{- if .Get "block" }}<figure class="picture-block">{{ end -}}
-{{- if .Get "paragraph" }}<p>{{ end -}}
-{{- with .Get "link" }}<a href="{{ . }}"{{ with $.Get "link-title" }} title="{{ . }}"{{ end }}{{ if $.Get "new-window" }} target="_blank"{{ end }}>{{ end -}}
-<img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}{{ with $class }} class="{{ delimit . " " }}"{{ end }}>
-{{- if .Get "link" }}</a>{{ end -}}
-{{- if .Get "paragraph" }}</p>{{ end -}}
-{{- if .Get "block" }}</figure>{{ end -}}
+{{- with .Get "align" -}}
+	{{- $class = $class | append (printf "align%s" .) -}}
+{{- else -}}
+	{{- if ne (.Get "frame") "false" -}}
+		{{- $class = $class | append "framed" -}}
+	{{- end -}}
+{{- end -}}
+{{- with .Get "float" -}}
+	{{- $class = $class | append (printf "float-%s" .) -}}
+{{- end -}}
+{{- with .Get "class" -}}
+	{{- $class = $class | append (split . " ") -}}
+{{- end -}}
+{{- $block := .Get "block" -}}
+{{- $paragraph := and (not $block) (partial "stands-alone.html" .) -}}
+{{- if $block -}}
+	<figure class="picture-block">
+{{- end -}}
+{{- if $paragraph -}}
+	<p>
+{{- end -}}
+	{{- with .Get "link" -}}
+		<a href="{{ . }}"{{ with $.Get "link-title" }} title="{{ . }}"{{ end }}{{ if $.Get "new-window" }} target="_blank"{{ end }}>
+	{{- end -}}
+		<img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}{{ with $class }} class="{{ delimit . " " }}"{{ end }}>
+	{{- if .Get "link" -}}
+		</a>
+	{{- end -}}
+{{- if $paragraph -}}
+	</p>
+{{- end -}}
+{{- if $block -}}
+	</figure>
+{{- end -}}

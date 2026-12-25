@@ -1,0 +1,10 @@
+{{ $lines := split (readFile (path.Join "content" .Page.File.Path)) "\n" }}
+{{ $number := .Position.LineNumber }}
+{{ $before := index $lines (sub $number 2) | strings.TrimSpace }}
+{{ $after := "" }}
+{{ if lt $number (len $lines) }}
+	{{ $after = index $lines $number | strings.TrimSpace }}
+{{ end }}
+{{ $alone := printf `^\{\{< %[1]s [^{}]*>\}\}([^{}]*\{\{< /%[1]s >\}\})?$` .Name }}
+{{ $isLineAlone := findRE $alone (index $lines (sub $number 1) | strings.TrimSpace) }}
+{{ return and (gt (len $isLineAlone) 0) (in (slice "" "---") $before) (eq $after "") }}

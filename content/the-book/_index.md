@@ -2,7 +2,7 @@
 title: "*Missing Mila, Finding Family* by Margaret E. Ward"
 layout: onecolumn
 ---
-{{< picture src="https://static.anasmiracle.com/2009/07/Ward_F11-200x300.jpg" width="200" height="300" align="left" link="https://static.anasmiracle.com/2009/07/Ward_F11.jpg" new-window="true" paragraph="true" >}}
+{{< picture src="https://static.anasmiracle.com/2009/07/Ward_F11-200x300.jpg" width="200" height="300" align="left" link="https://static.anasmiracle.com/2009/07/Ward_F11.jpg" new-window="true" >}}
 
 It’s finally here. After about 7 years of researching, writing and editing my book is being published this fall. The book is {{< new-window href="http://www.utexas.edu/utpress/books/warmis.html" >}}available to order{{< /new-window >}} on the University of Texas Press website.
 

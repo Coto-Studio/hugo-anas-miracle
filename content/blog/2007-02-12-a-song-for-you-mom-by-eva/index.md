@@ -14,7 +14,7 @@ aliases:
 ---
 Every time I listen to this song I think about you Mom, I feel those words are pretty much of what I have inside of me. I really miss you Mom and you haven’t gone anywhere since you are still here in my heart. I love you.
 
-{{< video src="https://www.youtube.com/embed/PWp6OuMtbTw?feature=oembed" title="The Calling - Could It Be Any Harder (Official Video)" paragraph="true" >}}
+{{< video src="https://www.youtube.com/embed/PWp6OuMtbTw?feature=oembed" title="The Calling - Could It Be Any Harder (Official Video)" >}}
 
 > Fade away, fade away, fade away…\
 > You left me with goodbye and open arms\

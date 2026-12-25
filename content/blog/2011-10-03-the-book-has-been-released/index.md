@@ -13,4 +13,4 @@ Our anticipation has been running pretty high during September. First, unexpecte
 
 This means the months of waiting are finally over, in fact the book is out nearly a month ahead of schedule.  Now, when you order it through the press,  it  should be filled immediately. That is until the first edition runs out.  So don’t wait any longer!
 
-{{< new-window href="http://www.missingmila.com" title="Missing Mila, Finding Family" paragraph="true" >}}http://www.missingmila.com{{< /new-window >}}
+{{< new-window href="http://www.missingmila.com" title="Missing Mila, Finding Family" >}}http://www.missingmila.com{{< /new-window >}}

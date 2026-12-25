@@ -12,7 +12,7 @@ tags:
 aliases:
   - /2010/07/why-i-want-to-speak-at-140conf-and-how-you-can-help/
 ---
-{{< picture src="https://static.anasmiracle.com/2010/07/highres_11949081-150x150.jpg" width="150" height="150" align="left" link="https://static.anasmiracle.com/2010/07/highres_11949081.jpeg" paragraph="true" >}}
+{{< picture src="https://static.anasmiracle.com/2010/07/highres_11949081-150x150.jpg" width="150" height="150" align="left" link="https://static.anasmiracle.com/2010/07/highres_11949081.jpeg" >}}
 
 ##
 

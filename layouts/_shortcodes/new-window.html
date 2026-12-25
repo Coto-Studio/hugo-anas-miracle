@@ -1,3 +1,10 @@
-{{- if .Get "paragraph" }}<p>{{ end -}}
-<a href="{{ .Get "href" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}{{ with .Get "rel" }} rel="{{ . }}"{{ end }} target="_blank">{{ .Inner | .Page.RenderString }}</a>
-{{- if .Get "paragraph" }}</p>{{ end -}}
+{{- $paragraph := partial "stands-alone.html" . -}}
+{{- if $paragraph -}}
+	<p>
+{{- end -}}
+	<a href="{{ .Get "href" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}{{ with .Get "rel" }} rel="{{ . }}"{{ end }} target="_blank">
+		{{- .Inner | .Page.RenderString -}}
+	</a>
+{{- if $paragraph -}}
+	</p>
+{{- end -}}
