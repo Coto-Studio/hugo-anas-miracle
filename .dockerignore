@@ -1,0 +1,10 @@
+*
+!adapters
+!assets
+!config
+!content
+!data
+!layouts
+!static
+!httpd.conf
+**/.DS_Store
