@@ -1,5 +1,10 @@
 <figure class="caption{{ with .Get "align" }} align{{ . }}{{ end }}" style="width: {{ add (int (.Get "width")) 10 }}px">
-{{- with .Get "link" }}<a href="{{ . }}"{{ with $.Get "link-title" }} title="{{ . }}"{{ end }}{{ if $.Get "new-window" }} target="_blank"{{ end }}>{{ end -}}
-<img{{ with .Get "picture-align" }} class="align{{ . }}"{{ else }}{{ if ne (.Get "frame") "false" }} class="framed"{{ end }}{{ end }} src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}>
-{{- if .Get "link" }}</a>{{ end -}}
-<figcaption>{{ .Inner | .Page.RenderString }}</figcaption></figure>
+	{{- with .Get "link" -}}
+		<a href="{{ . }}"{{ with $.Get "link-title" }} title="{{ . }}"{{ end }}{{ if $.Get "new-window" }} target="_blank"{{ end }}>
+	{{- end -}}
+		<img{{ with .Get "picture-align" }} class="align{{ . }}"{{ else }}{{ if ne (.Get "frame") "false" }} class="framed"{{ end }}{{ end }} src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}>
+	{{- if .Get "link" -}}
+		</a>
+	{{- end }}
+	<figcaption>{{ .Inner | .Page.RenderString }}</figcaption>
+</figure>
