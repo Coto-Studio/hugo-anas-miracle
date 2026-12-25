@@ -1,0 +1,9 @@
+{{ $paginator := partial "paginator.html" . }}
+{{ partial "list-nav.html" (dict "paginator" $paginator "class" "nav-above") }}
+{{ if eq .Type "authors" }}
+	{{ partial "author-box.html" (dict "author" . "size" 60) }}
+{{ end }}
+{{ range $index, $post := $paginator.Pages }}
+	{{ partial "list-entry.html" (dict "page" $post "isFirst" (eq $index 0)) }}
+{{ end }}
+{{ partial "list-nav.html" (dict "paginator" $paginator "class" "nav-below") }}

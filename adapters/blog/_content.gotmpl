@@ -1,0 +1,17 @@
+{{ $months := slice }}
+{{ range os.ReadDir "content/blog" }}
+  {{ if .IsDir }}
+    {{ $months = $months | append (substr .Name 0 7) }}
+  {{ end }}
+{{ end }}
+{{ range uniq $months }}
+  {{ $date := time.AsTime (printf "%s-01" .) }}
+  {{ $.AddPage (dict
+    "kind" "section"
+    "path" ($date.Format "2006/01")
+    "title" ($date.Format "January 2006")
+    "type" "month"
+    "dates" (dict "date" $date)
+    "sitemap" (dict "disable" true)
+  ) }}
+{{ end }}

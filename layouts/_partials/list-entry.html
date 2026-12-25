@@ -1,0 +1,15 @@
+<article class="entry">
+	<header class="entry-header">
+		<h1 class="entry-title"><a href="{{ .page.RelPermalink }}" rel="bookmark">{{ partial "heading.html" .page }}</a></h1>
+		{{ partial "byline.html" .page }}
+	</header>
+	<div class="entry-content">
+		{{ partial "body.html" . }}
+	</div>
+	<footer class="entry-meta">
+		<p>
+			{{- with .page.GetTerms "categories" }}<span>Posted in</span> {{ partial "term-links.html" . }}{{ end }}
+			{{- with .page.GetTerms "tags" }} <span aria-hidden="true">| </span><span>Tagged</span> {{ partial "term-links.html" . }}{{ end -}}
+		</p>
+	</footer>
+</article>

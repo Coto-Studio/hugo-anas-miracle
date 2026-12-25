@@ -1,0 +1,6 @@
+{{ define "main" }}
+	<header class="page-header">
+		<h1 class="page-title">Author Archives: <a href="{{ .RelPermalink }}">{{ partial "heading.html" . }}</a></h1>
+	</header>
+	{{ partial "post-list.html" . }}
+{{ end }}

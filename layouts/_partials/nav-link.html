@@ -1,0 +1,2 @@
+{{- $current := .current -}}
+{{- with .page }}<a href="{{ .RelPermalink }}"{{ if eq . $current }} aria-current="page"{{ end }}>{{ .Title }}</a>{{ end -}}

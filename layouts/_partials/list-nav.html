@@ -1,0 +1,10 @@
+{{ $class := .class }}
+{{ with .paginator }}
+	{{ if gt .TotalPages 1 }}
+		<nav class="post-nav {{ $class }}" aria-label="Post navigation">
+			<h3 class="visually-hidden">Post navigation</h3>
+			{{ with .Next }}<div class="older"><a href="{{ .URL }}"><span aria-hidden="true">←</span> Older posts</a></div>{{ end }}
+			{{ with .Prev }}<div class="newer"><a href="{{ .URL }}">Newer posts <span aria-hidden="true">→</span></a></div>{{ end }}
+		</nav>
+	{{ end }}
+{{ end }}

@@ -1,0 +1,10 @@
+{{ $pages := slice }}
+{{ range partialCached "months.html" "all" }}
+	{{ $path := (index .Pages 0).Date.Format "/blog/2006/01" }}
+	{{ with site.GetPage $path }}
+		{{ $pages = $pages | append . }}
+	{{ else }}
+		{{ errorf "No page for the month %s: does a folder name in content/blog differ from its post's date?" $path }}
+	{{ end }}
+{{ end }}
+{{ return $pages }}

@@ -1,0 +1,7 @@
+{{ define "main" }}
+	<header class="page-header">
+		<h1 class="page-title">{{ title .Data.Singular }} Archives: {{ partial "heading.html" . }}</h1>
+		{{ with .Description }}<p>{{ . }}</p>{{ end }}
+	</header>
+	{{ partial "post-list.html" . }}
+{{ end }}

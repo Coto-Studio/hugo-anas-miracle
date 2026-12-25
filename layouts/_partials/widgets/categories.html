@@ -1,0 +1,8 @@
+<section class="widget">
+	<h2>Categories</h2>
+	<ul>
+		{{ range site.Taxonomies.categories.Alphabetical }}
+			<li>{{ partial "nav-link.html" (dict "page" .Page "current" $) }}</li>
+		{{ end }}
+	</ul>
+</section>
