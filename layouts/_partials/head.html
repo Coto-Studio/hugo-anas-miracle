@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ $title }}</title>
 <meta name="description" content="{{ partial "description.html" . }}">
-{{ if eq $kind "search" }}
+{{ if or site.Params.noindex (eq $kind "search") }}
 	<meta name="robots" content="noindex">
 {{ end }}
 {{ if in (slice "page" "post") $kind }}

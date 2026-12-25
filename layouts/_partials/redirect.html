@@ -3,6 +3,9 @@
 <head>
 	<meta charset="utf-8">
 	<title>{{ . }}</title>
+	{{ if site.Params.noindex }}
+		<meta name="robots" content="noindex">
+	{{ end }}
 	<link rel="canonical" href="{{ . }}">
 	<meta http-equiv="refresh" content="0; url={{ . }}">
 </head>

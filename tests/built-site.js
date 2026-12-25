@@ -31,16 +31,23 @@ export async function buildSite(environment) {
 async function readPage(path) {
   const links = [];
   const ids = [];
-  const rewriter = new HTMLRewriter().on("[id]", {
-    element: (element) => void ids.push(element.getAttribute("id")),
-  });
+  let isHidden = false;
+  const rewriter = new HTMLRewriter()
+    .on("[id]", {
+      element: (element) => void ids.push(element.getAttribute("id")),
+    })
+    .on('meta[name="robots"][content="noindex"]', {
+      element: () => {
+        isHidden = true;
+      },
+    });
   for (const [selector, attribute] of Object.entries(LINK_ATTRIBUTES)) {
     rewriter.on(selector, {
       element: (element) => void links.push(element.getAttribute(attribute)),
     });
   }
   const html = rewriter.transform(await Bun.file(path).text());
-  return { links, ids, hasBlockedValue: html.toLowerCase().includes(BLOCKED_VALUE) };
+  return { links, ids, isHidden, hasBlockedValue: html.toLowerCase().includes(BLOCKED_VALUE) };
 }
 
 export async function readPages(root) {
@@ -80,6 +87,10 @@ export function brokenLinks(root, baseURL, pages) {
 
 export function pagesWithBlockedValues(pages) {
   return [...pages].filter(([, { hasBlockedValue }]) => hasBlockedValue).map(([file]) => file);
+}
+
+export function pagesHiddenFromSearchEngines(pages) {
+  return [...pages].filter(([, { isHidden }]) => isHidden).map(([file]) => file);
 }
 
 export function duplicateIds(pages) {

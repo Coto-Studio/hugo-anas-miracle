@@ -21,6 +21,8 @@ docker --context orbstack run --rm -p 127.0.0.1:3000:3000 hugo-anas-miracle
 
 `--build-arg ENVIRONMENT=dev` builds with the `dev` settings. The analytics script belongs to the `main` settings only.
 
+The `dev` settings build a full copy of the site for `beta.anasmiracle.com`. `noindex` in `config/dev/params.toml` puts `<meta name="robots" content="noindex">` on every page of it, redirect pages included. `robots.txt` still allows crawling, or a crawler would never see the tag. In the `main` build only `/search/` carries it.
+
 ## The Hugo version
 
 The search page uses [Hugo's own search](https://gohugo.io/configuration/search/), which is experimental, so `config/_default/module.toml` allows one Hugo version and every build stops on another.
