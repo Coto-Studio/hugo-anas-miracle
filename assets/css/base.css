@@ -6,8 +6,6 @@ p,
 ul,
 ol,
 blockquote,
-fieldset,
-legend,
 td {
 	margin: 0;
 	padding: 0;
@@ -122,7 +120,6 @@ td {
 	vertical-align: baseline;
 }
 
-fieldset,
 iframe {
 	border: 0;
 }
@@ -131,7 +128,7 @@ figure {
 	margin: 0 0 1em;
 }
 
-input:is([type="search"], [type="text"], [type="email"], [type="url"], [type="number"]) {
+input[type="search"] {
 	padding: 3px;
 	border: 1px solid var(--color-border);
 	background: #fafafa;

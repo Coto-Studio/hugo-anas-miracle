@@ -1,5 +1,5 @@
 {{ $wordCount := 40 }}
-{{ $text := .Content | strings.ReplaceRE `(?s)<(figure|form)\b.*?</(figure|form)>` " " | strings.ReplaceRE `<(/p|/h[1-6]|/li|/figcaption|/div|br)\b` " <$1" | plainify | htmlUnescape | strings.ReplaceRE `[\s\x{a0}]+` " " | strings.TrimSpace }}
+{{ $text := .Content | strings.ReplaceRE `(?s)<figure\b.*?</figure>` " " | strings.ReplaceRE `<(/p|/h[1-6]|/li|/figcaption|/div|br)\b` " <$1" | plainify | htmlUnescape | strings.ReplaceRE `[\s\x{a0}]+` " " | strings.TrimSpace }}
 {{ with $text }}
 	{{ $words := split . " " }}
 	<p>{{ delimit (first $wordCount $words) " " }}{{ if gt (len $words) $wordCount }} … <a href="{{ $.RelPermalink }}">Continue reading <span aria-hidden="true">→</span></a>{{ end }}</p>
