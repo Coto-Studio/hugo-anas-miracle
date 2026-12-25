@@ -78,8 +78,8 @@ A push to `main` or `dev` runs `.github/workflows/cs-hugo-build-and-deploy.yaml`
 
 The workflow and the template take these from GitHub and 1Password:
 
-- Repository secret: `OP_SERVICE_ACCOUNT_TOKEN`
-- Repository variables: `WORKFLOWS_OP_REF`, `CLIENTS_VAULT_ID`, `ITEM_ID`, `TS_OAUTH_CLIENT_ID_OP_REF`, `TS_OAUTH_SECRET_OP_REF`, `PUSHOVER_USER_KEY_OP_REF`, `PUSHOVER_API_TOKEN_GITHUB_OP_REF`
+- Repository variable: `ITEM_ID`. It is the only one to set on this repository.
+- Set for the whole `Coto-Studio` organisation: the secret `OP_SERVICE_ACCOUNT_TOKEN`, and the variables `WORKFLOWS_OP_REF`, `CLIENTS_VAULT_ID`, `TS_OAUTH_CLIENT_ID_OP_REF`, `TS_OAUTH_SECRET_OP_REF`, `PUSHOVER_USER_KEY_OP_REF`, `PUSHOVER_API_TOKEN_GITHUB_OP_REF`
 - Fields of the 1Password item: `deploy/image`, `deploy/stack`, `deploy/service`, `deploy/port` (3000), `deploy/host`, `deploy/user`, `domain/main` (`anasmiracle.com`), `domain/dev` (`beta.anasmiracle.com`)
 
 The rendered `docker-stack-op.yaml` holds secrets and is never committed.
