@@ -11,6 +11,7 @@
 @import "author.css" layer(components);
 @import "media.css" layer(components);
 @import "comments.css" layer(components);
+@import "signup-form.css" layer(components);
 @import "widgets.css" layer(components);
 @import "assistive.css" layer(utilities);
 @import "print.css" layer(print) print;

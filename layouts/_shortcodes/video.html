@@ -1,0 +1,5 @@
+{{- with .Get "aspect" }}<figure class="video video-{{ . }}">{{ end -}}
+{{- if .Get "paragraph" }}<p>{{ end -}}
+<iframe{{ with .Get "title" }} title="{{ . }}"{{ end }} width="584" height="438" src="{{ .Get "src" }}" frameborder="0" allowfullscreen></iframe>
+{{- if .Get "paragraph" }}</p>{{ end -}}
+{{- if .Get "aspect" }}</figure>{{ end -}}

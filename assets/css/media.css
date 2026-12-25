@@ -82,20 +82,42 @@ figcaption {
 	}
 }
 
-.wp-block-image {
-	.alignleft {
+.portrait {
+	clear: left;
+
+	&:not(:first-child) {
+		padding-block-start: 1em;
+	}
+
+	figure {
 		display: table;
 		float: left;
 		margin: 0.5em 1em 0.5em 0;
-
-		> figcaption {
-			display: table-caption;
-			caption-side: bottom;
-		}
 	}
 
-	> a,
-	> figure > a {
+	figcaption {
+		display: table-caption;
+		caption-side: bottom;
+	}
+
+	a {
+		display: inline-block;
+		color: inherit;
+	}
+
+	img {
+		box-sizing: border-box;
+		inline-size: 200px;
+		block-size: auto;
+		max-inline-size: 100%;
+		aspect-ratio: 1;
+		object-fit: cover;
+		vertical-align: bottom;
+	}
+}
+
+.picture-block {
+	> a {
 		display: inline-block;
 		color: inherit;
 	}
@@ -108,20 +130,38 @@ figcaption {
 	}
 }
 
-.wp-block-embed {
+img.float-left {
+	float: left;
+	margin-inline: 0 1em;
+}
+
+img.tight-left {
+	margin: 0 0 10px 10px;
+}
+
+img.tight-right {
+	margin: 0 10px 10px 0;
+}
+
+img.natural {
+	inline-size: auto;
+	block-size: auto;
+}
+
+.video {
 	overflow-wrap: break-word;
 }
 
-[class*="wp-embed-aspect-"] iframe {
+.video iframe {
 	display: block;
 	inline-size: 100%;
 	block-size: auto;
 }
 
-.wp-embed-aspect-4-3 iframe {
+.video-4-3 iframe {
 	aspect-ratio: 4 / 3;
 }
 
-.wp-embed-aspect-16-9 iframe {
+.video-16-9 iframe {
 	aspect-ratio: 16 / 9;
 }

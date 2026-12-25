@@ -1,0 +1,17 @@
+{{- $fields := .Get "fields" -}}
+<div class="signup-form{{ if $fields }} signup-form-boxed{{ end }}">
+	<form action="http://anasmiracle.us1.list-manage.com/subscribe/post?u=31bec005619ab06160e487c5e&id=fb90905c21" method="post">
+		<fieldset>
+			<legend>{{ .Get "legend" }}</legend>
+			<div class="signup-note">{{ .Get "note" }}</div>
+			{{ range slice (dict "name" "EMAIL" "label" "Email Address *") (dict "name" "FNAME" "label" "First Name") (dict "name" "LNAME" "label" "Last Name") }}
+				<div class="signup-field">
+					<p><label for="mce-{{ .name }}">{{ .label }}</label></p>
+					{{ if $fields }}<p><input id="mce-{{ .name }}" name="{{ .name }}" type="text"></p>{{ end }}
+				</div>
+			{{ end }}
+			{{ if $fields }}<div><input name="subscribe" type="submit" value="Join Our Journey"></div>{{ end }}
+		</fieldset>
+		<p><a href="/"{{ if $fields }} hidden{{ end }}>Close</a></p>
+	</form>
+</div>

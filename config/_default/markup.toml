@@ -5,5 +5,7 @@
       disable = true
   [goldmark.parser]
     autoHeadingID = false
+    [goldmark.parser.attribute]
+      block = true
   [goldmark.renderer]
     unsafe = true
