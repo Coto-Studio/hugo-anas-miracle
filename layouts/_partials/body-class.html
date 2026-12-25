@@ -1,4 +1,4 @@
-{{ $classes := dict "page" "singular page" "post" "singular" "not-found" "not-found" "list" "" }}
+{{ $classes := dict "page" "singular page" "post" "singular" "not-found" "not-found" "list" "" "search" "" }}
 {{ $class := index $classes (partial "page-kind.html" .) }}
 {{ if gt (partial "page-number.html" .) 1 }}
 	{{ $class = "paged" }}

@@ -1,5 +1,6 @@
 [hugoVersion]
   min = "0.172.4"
+  max = "0.172.4"
 
 [[mounts]]
   source = "content"

@@ -12,7 +12,7 @@
 			<main id="content">
 				{{ block "main" . }}{{ end }}
 			</main>
-			{{ if eq (partial "page-kind.html" .) "list" }}
+			{{ if in (slice "list" "search") (partial "page-kind.html" .) }}
 				{{ partial "sidebar.html" . }}
 			{{ end }}
 		</div>

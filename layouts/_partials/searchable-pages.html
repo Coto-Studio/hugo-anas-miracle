@@ -1,0 +1,7 @@
+{{ $undated := slice site.Home }}
+{{ range where site.Pages "Kind" "in" (slice "page" "section") }}
+	{{ if eq (partial "page-kind.html" .) "page" }}
+		{{ $undated = $undated | append . }}
+	{{ end }}
+{{ end }}
+{{ return ((site.GetPage "/blog").RegularPages.ByDate.Reverse | append $undated) }}

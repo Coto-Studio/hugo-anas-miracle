@@ -1,0 +1,35 @@
+{{ define "main" }}
+	{{ partial "check-hugo-version.html" . }}
+	<noscript>
+		<p>Searching this site needs JavaScript. You can still <a href="{{ "blog/" | relURL }}">read through the blog</a>.</p>
+	</noscript>
+	<header class="page-header search-header">
+		<h1 class="page-title" id="search-heading" hidden>Search Results for: <span></span></h1>
+		<p id="search-count" role="status"></p>
+	</header>
+	<div id="search-results" data-client="{{ (site.SearchClient | minify | fingerprint).RelPermalink }}"></div>
+	<button class="search-more" id="search-more" type="button" hidden>More results</button>
+	{{ range slice
+		(dict "id" "search-start" "title" "Search" "text" "What are you looking for? Type a word or a name.")
+		(dict "id" "search-nothing" "title" "Nothing Found" "text" "Sorry, but nothing matched your search criteria. Please try again with some different keywords.")
+		(dict "id" "search-failed" "title" "Search Is Not Working" "text" "Sorry, but the search could not be loaded. Please try again in a moment.")
+	}}
+		<article class="search-message" id="{{ .id }}" hidden>
+			<header class="entry-header">
+				<h1 class="entry-title">{{ .title }}</h1>
+			</header>
+			<div class="entry-content">
+				<p>{{ .text }}</p>
+				{{ partial "search-form.html" . }}
+			</div>
+		</article>
+	{{ end }}
+	<template id="search-entries">
+		{{ range partial "searchable-pages.html" . }}
+			{{ partial "list-entry.html" (dict "page" . "isExtract" true) }}
+		{{ end }}
+	</template>
+	{{ with resources.Get "js/search.js" | minify | fingerprint }}
+		<script type="module" src="{{ .RelPermalink }}"></script>
+	{{ end }}
+{{ end }}

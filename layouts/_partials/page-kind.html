@@ -1,6 +1,8 @@
 {{ $kind := "page" }}
 {{ if eq .Kind "404" }}
 	{{ $kind = "not-found" }}
+{{ else if eq .Type "search" }}
+	{{ $kind = "search" }}
 {{ else if or (eq .Kind "term") (and .IsSection (eq .Section "blog")) }}
 	{{ $kind = "list" }}
 {{ else if eq .Section "blog" }}

@@ -1,0 +1,13 @@
+enable = true
+
+[fields]
+  title = 1
+  content = 1
+  tags = 1
+
+[[excludes]]
+  path = "/{search,redirect-*}"
+
+[[excludes]]
+  kind = "section"
+  path = "{/blog,/blog/**}"
