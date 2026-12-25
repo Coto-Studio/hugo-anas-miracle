@@ -16,7 +16,7 @@ tags:
 aliases:
   - /2010/07/becoming-one-family-an-interview-you-dont-want-to-miss/
 ---
-{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/123715300_d847a5ecd3_m.jpg" width="240" height="156" align="left" link="http://farm1.static.flickr.com/37/123715300_d847a5ecd3_z.jpg" >}}I’m very excited to announce the first interview for the yet to be titled [documentary I’m working on](/blog/2010/06/21/start-of-something-new-making-a-documentary/). The interview is going to be about becoming one family. It will take place Saturday July 31st and we will be broadcasting the interview live so you can be part of the filming.
+{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/123715300_d847a5ecd3_m.jpg" alt="Two young men, a young woman, a boy in a cap and a small girl standing close with their arms around each other" width="240" height="156" align="left" link="http://farm1.static.flickr.com/37/123715300_d847a5ecd3_z.jpg" >}}I’m very excited to announce the first interview for the yet to be titled [documentary I’m working on](/blog/2010/06/21/start-of-something-new-making-a-documentary/). The interview is going to be about becoming one family. It will take place Saturday July 31st and we will be broadcasting the interview live so you can be part of the filming.
 
 One question I get a lot is: What was it like for your families when you were reunited? It’s difficult to say because it was an emotional time for everyone. We were people from two completely different backgrounds thrown together by chance. Our own real connection was through me and I was only 16.
 

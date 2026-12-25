@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2010/08/the-last-time-i-saw-her-remember-my-grandmother-mama-chila/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2010/08/DSC01180-300x225.jpg" width="300" height="225" align="left" link="https://static.anasmiracle.com/2010/08/DSC01180.jpg" >}}May 2008{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2010/08/DSC01180-300x225.jpg" alt="An older woman, a young man and two other women standing arm in arm in a bright living room" width="300" height="225" align="left" link="https://static.anasmiracle.com/2010/08/DSC01180.jpg" >}}May 2008{{< /captioned-picture >}}
 
 ## A Remarkable Woman
 

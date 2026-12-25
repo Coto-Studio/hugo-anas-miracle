@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2007/03/being-adopted-by-nelsonroberto/
 ---
-{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/420504368_fdb17471d5_m.jpg" width="240" height="190" align="left" title="Christmas 2006" >}}I think adoption is one of the most wonderful and at the same time one of the most difficult things I have experienced in my life. The joy of adoption can best be described by the quote that begins this [blog](/blog/2007/01/13/introduction/ "Introduction").
+{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/420504368_fdb17471d5_m.jpg" alt="Five adults and a girl standing together in front of a Christmas tree" width="240" height="190" align="left" title="Christmas 2006" >}}I think adoption is one of the most wonderful and at the same time one of the most difficult things I have experienced in my life. The joy of adoption can best be described by the quote that begins this [blog](/blog/2007/01/13/introduction/ "Introduction").
 
 > Losing ones family obliges us to find ones family. Not always the family that is our blood but the family that can become our blood.
 

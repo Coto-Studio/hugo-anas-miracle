@@ -16,7 +16,7 @@ tags:
 aliases:
   - /2010/12/return-to-el-salvador-the-escobars/
 ---
-{{< picture src="https://static.anasmiracle.com/2010/12/IMG_0824-e1293637729886-300x143.jpg" width="300" height="143" align="left" link="https://static.anasmiracle.com/2010/12/IMG_0824-e1293637729886.jpg" >}}For most of the past 12 years I have gotten to know my father’s side of the family more than my mother’s. This is because I usually stay with my father and sister. My family there is very “Coto,” and it’s easy to see how similar we are. When I first met my family, I noticed right away that the Cotos walk the same. We have a distinctive duck waddle that is easy to spot when we are together. The more time I spend with my bother, sisters and father, the more of these traits I have noticed.
+{{< picture src="https://static.anasmiracle.com/2010/12/IMG_0824-e1293637729886-300x143.jpg" alt="Five women in evening clothes standing side by side outdoors at night" width="300" height="143" align="left" link="https://static.anasmiracle.com/2010/12/IMG_0824-e1293637729886.jpg" >}}For most of the past 12 years I have gotten to know my father’s side of the family more than my mother’s. This is because I usually stay with my father and sister. My family there is very “Coto,” and it’s easy to see how similar we are. When I first met my family, I noticed right away that the Cotos walk the same. We have a distinctive duck waddle that is easy to spot when we are together. The more time I spend with my bother, sisters and father, the more of these traits I have noticed.
 
 Since most of the Escobars are still in El Salvador, I haven’t had a chance to get to know them as well. During this trip I really got to see what the other side of the family was like.
 

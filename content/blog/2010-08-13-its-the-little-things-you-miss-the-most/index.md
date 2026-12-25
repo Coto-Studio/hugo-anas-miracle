@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2010/08/its-the-little-things-you-miss-the-most/
 ---
-## {{< picture src="https://static.anasmiracle.com/elsewhere/flickr/4853209666_a5cb96e896.jpg" width="500" height="333" align="none" link="http://www.flickr.com/photos/mcescobar1/4853209666/in/set-72157624511515903/" >}}
+## {{< picture src="https://static.anasmiracle.com/elsewhere/flickr/4853209666_a5cb96e896.jpg" alt="A woman with long hair holding a spoon over a pottery mug and smiling at something off to the side" width="500" height="333" align="none" link="http://www.flickr.com/photos/mcescobar1/4853209666/in/set-72157624511515903/" >}}
 
 ## The Little Things
 

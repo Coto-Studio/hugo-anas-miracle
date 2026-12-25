@@ -12,7 +12,7 @@ tags:
 aliases:
   - /2010/07/finding-a-tribe-why-do-you-like-our-story/
 ---
-## {{< picture src="https://static.anasmiracle.com/2010/07/tribes_01-210x300.jpg" width="210" height="300" align="left" link="https://static.anasmiracle.com/2010/07/tribes_01.jpg" >}}The State of Marketing
+## {{< picture src="https://static.anasmiracle.com/2010/07/tribes_01-210x300.jpg" alt="Cover of Seth Godin’s book Tribes: We Need You to Lead Us, with a crowd in a ring around one person" width="210" height="300" align="left" link="https://static.anasmiracle.com/2010/07/tribes_01.jpg" >}}The State of Marketing
 
 {{< new-window href="http://sethgodin.com/sg/" >}}Seth Godin{{< /new-window >}} is one of my favorite authors and marketers. He really understands the state of marketing in today’s world. If you aren’t familiar with his work then I highly recommend you check out [some of his books](http://sethgodin.com/sg/books.asp).
 

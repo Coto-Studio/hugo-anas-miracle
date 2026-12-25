@@ -13,7 +13,7 @@ aliases:
   - /2010/07/on-the-cutting-edge-digital-still-cameras-for-film-part-3/
 ---
 Photo by [v8media](http://www.flickr.com/photos/v8media/4523837340/)\
-{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/4523837340_0b1e37fbf5_m.jpg" width="240" height="159" float="left" frame="false" >}}[In part 2](/blog/2010/07/01/on-the-cutting-edge-digital-still-cameras-for-film-part-2/ "On the cutting edge, digital still cameras for film. Part 2") I talked about some of the advantages to using digital still camera for film. In this post I’ll be talking about the disadvantages to using this kind of camera.
+{{< picture src="https://static.anasmiracle.com/elsewhere/flickr/4523837340_0b1e37fbf5_m.jpg" alt="A Canon still camera on a tripod, fitted for filming with a Rode microphone, a handle and video cables" width="240" height="159" float="left" frame="false" >}}[In part 2](/blog/2010/07/01/on-the-cutting-edge-digital-still-cameras-for-film-part-2/ "On the cutting edge, digital still cameras for film. Part 2") I talked about some of the advantages to using digital still camera for film. In this post I’ll be talking about the disadvantages to using this kind of camera.
 
 ## Drawbacks
 

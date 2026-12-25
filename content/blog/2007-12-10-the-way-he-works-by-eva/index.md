@@ -14,7 +14,7 @@ tags:
 aliases:
   - /2007/12/the-way-he-works-by-eva/
 ---
-{{< picture src="https://static.anasmiracle.com/2022/11/DSC03758-1024x768.jpg" width="1024" height="768" link="https://static.anasmiracle.com/2022/11/DSC03758.jpg" block="true" >}}
+{{< picture src="https://static.anasmiracle.com/2022/11/DSC03758-1024x768.jpg" alt="Seven people standing close together outdoors at night, one woman with her arms around a girl" width="1024" height="768" link="https://static.anasmiracle.com/2022/11/DSC03758.jpg" block="true" >}}
 
 Have you ever thought about your purpose in life? Have you ever thought about the mission you have and the reason why you are here today?
 

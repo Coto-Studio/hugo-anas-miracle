@@ -16,7 +16,7 @@ tags:
 aliases:
   - /2010/12/return-to-el-salvador-visiting-mariano/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2010/12/photo-4-225x300.jpg" width="225" height="300" align="left" link="https://static.anasmiracle.com/2010/12/photo-4.jpeg" >}}Luis, Mariano and Myself{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2010/12/photo-4-225x300.jpg" alt="Three men standing in a living room, the older one in the middle in a dark shop coat" width="225" height="300" align="left" link="https://static.anasmiracle.com/2010/12/photo-4.jpeg" >}}Luis, Mariano and Myself{{< /captioned-picture >}}
 
 After spending a couple of days with the Escobars, I thought I should reach out to my father’s side of the family. My cousin Luis picked me up at my Aunt Dalilla’s house. We were going to his brother’s house for dinner. Before we got to dinner, we stopped by his house to wait for my cousins Cecelia and Doris. Luis lives in a small apartment on top of his father’s car parts and accessories store.
 

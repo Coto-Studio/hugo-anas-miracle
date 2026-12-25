@@ -12,7 +12,7 @@ tags:
 aliases:
   - /2010/07/on-the-cutting-edge-digital-still-cameras-for-film-part-4/
 ---
-{{< captioned-picture src="https://static.anasmiracle.com/2010/07/Mobile-Photo-Jul-14-2010-11-50-13-PM-150x150.jpg" width="150" height="150" align="none" link="https://static.anasmiracle.com/2010/07/Mobile-Photo-Jul-14-2010-11-50-13-PM.jpg" >}}My new Canon T2i{{< /captioned-picture >}}
+{{< captioned-picture src="https://static.anasmiracle.com/2010/07/Mobile-Photo-Jul-14-2010-11-50-13-PM-150x150.jpg" alt="A black Canon camera with its lens cap on, lying on a wooden table" width="150" height="150" align="none" link="https://static.anasmiracle.com/2010/07/Mobile-Photo-Jul-14-2010-11-50-13-PM.jpg" >}}My new Canon T2i{{< /captioned-picture >}}
 
 In [part 3](/blog/2010/07/06/on-the-cutting-edge-digital-still-cameras-for-film-part-3/) I talked about the drawbacks to using digital still cameras for film. In this part I’ll be talking about the equipment we are looking at.
 
