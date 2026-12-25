@@ -1,0 +1,30 @@
+{{- $posts := first 10 (site.GetPage "/blog").RegularPages -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>{{ site.Title }}</title>
+		<link>{{ .Permalink }}</link>
+		<atom:link href="{{ "feed/" | absURL }}" rel="self" type="application/rss+xml" />
+		<description>{{ site.Params.tagline }}</description>
+		<language>{{ site.Language.Locale }}</language>
+		{{- range first 1 $posts }}
+		<lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+		{{- end }}
+		{{- range $posts }}
+		<item>
+			<title>{{ .Title }}</title>
+			<link>{{ .Permalink }}</link>
+			<guid>{{ .Permalink }}</guid>
+			<pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+			{{- range .GetTerms "authors" }}
+			<dc:creator>{{ .Title }}</dc:creator>
+			{{- end }}
+			{{- range union (.GetTerms "categories") (.GetTerms "tags") }}
+			<category>{{ .Title }}</category>
+			{{- end }}
+			<description>{{ partial "description.html" . }}</description>
+			<content:encoded>{{ .Content | strings.ReplaceRE `(href|src)="/` (printf `$1="%s` site.BaseURL) | transform.XMLEscape | safeHTML }}</content:encoded>
+		</item>
+		{{- end }}
+	</channel>
+</rss>
