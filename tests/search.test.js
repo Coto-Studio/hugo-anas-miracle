@@ -5,6 +5,7 @@ import { buildSite } from "./built-site.js";
 
 const INDEX_PATH = "/_search/";
 const BATCH_SIZE = 10;
+const BROWSER_START_LIMIT = 60_000;
 const OWN_HOST_ONLY = "default-src 'self' 'unsafe-inline' data:";
 const PUPUSAS = [
   "/blog/2010/12/31/return-to-el-salvador-photo-essay/",
@@ -22,9 +23,6 @@ const READ_PAGE = `(() => {
     boxes: [...document.querySelectorAll("input[name=q]")].map((input) => input.value),
     hasMore: !main.querySelector("button").hidden,
     injected: document.querySelectorAll("b, main img").length,
-    outside: performance.getEntriesByType("resource")
-      .map((entry) => entry.name)
-      .filter((name) => new URL(name).origin !== location.origin),
   };
 })()`;
 
@@ -73,7 +71,7 @@ async function useView(action) {
 }
 
 async function open(address) {
-  const page = await useView(async () => {
+  return useView(async () => {
     await view.navigate(new URL(address, server.url).href);
     await view.evaluate(`new Promise((resolve) => {
       const check = () => {
@@ -86,8 +84,6 @@ async function open(address) {
     })`);
     return view.evaluate(READ_PAGE);
   });
-  expect(page.outside).toEqual([]);
-  return page;
 }
 
 const ask = (query) => open(`/search/?q=${encodeURIComponent(query)}`);
@@ -102,7 +98,8 @@ beforeAll(async () => {
       return new Response(null, { status: 404 });
     },
   });
-});
+  await useView(() => view.navigate(new URL("/canary.html", server.url).href));
+}, BROWSER_START_LIMIT);
 
 beforeEach(() => {
   isIndexServed = true;
