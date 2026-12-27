@@ -1,4 +1,0 @@
-{{ $versions := (readFile "config/_default/module.toml" | transform.Unmarshal).hugoVersion }}
-{{ if or (lt hugo.Version $versions.min) (gt hugo.Version $versions.max) }}
-	{{ errorf "This site builds with Hugo %s, not %s. The search may change between versions: run the gate, then change config/_default/module.toml." $versions.max hugo.Version }}
-{{ end }}

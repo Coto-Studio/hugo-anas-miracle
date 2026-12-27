@@ -6,11 +6,11 @@ The Hugo site for anasmiracle.com, the family blog of Ana's Miracle. It is an ar
 
 ```bash
 hugo server --environment dev
-hugo --minify --environment main
+hugo --minify --panicOnWarning --environment main
 bun run check
 ```
 
-`bun run check` builds the site with the `main` and `dev` settings and fails on a warning, a broken link inside the site, an ID used twice on a page, a search that does not give the right answer, or a `Dockerfile` whose Hugo differs from the one the site allows. Run it before every commit. It needs Bun 1.5+ and the Hugo version in `config/_default/module.toml`. The search tests open a browser through Bun: the system's own on a Mac, an installed Chrome elsewhere. Their server stops pages from loading anything from another host, so the gate does not use the network.
+`bun run check` builds the site with the `main` and `dev` settings and fails on a warning, a broken link inside the site, an ID used twice on a page, or a search that does not give the right answer. Run it before every commit. It needs Bun 1.5+ and the latest Hugo. The search tests open a browser through Bun: the system's own on a Mac, an installed Chrome elsewhere. Their server stops pages from loading anything from another host, so the gate does not use the network.
 
 To run the site as it is served:
 
@@ -25,17 +25,9 @@ The `dev` settings build a full copy of the site for `beta.anasmiracle.com`. `no
 
 ## The Hugo version
 
-The search page uses [Hugo's own search](https://gohugo.io/configuration/search/), which is experimental, so `config/_default/module.toml` allows one Hugo version and every build stops on another.
+The site builds with the latest Hugo. The `Dockerfile` takes `hugo:latest`, and the check before a deploy installs the version that this image holds. `min` in `config/_default/module.toml` is the oldest version that the site was tested with, and a build with `--panicOnWarning` stops on an older one.
 
-If the local Hugo has moved on, use Hugo's own image at that version:
-
-```bash
-docker --context orbstack run --rm -p 127.0.0.1:1313:1313 -v "$PWD":/project --entrypoint hugo ghcr.io/gohugoio/hugo:v0.172.4 server --bind 0.0.0.0 --environment dev
-```
-
-`bun run check` needs a `hugo` of that version first on `PATH`, from [Hugo's releases](https://github.com/gohugoio/hugo/releases).
-
-To move to a new version, change `min` and `max` in `config/_default/module.toml` and the tag in the `Dockerfile`, run the gate, and read what changed in the search.
+The search page uses [Hugo's own search](https://gohugo.io/configuration/search/), which is experimental and can change with any release. The check tests it, so a release that breaks it stops the deploy, and the site that is up stays as it is. Then read what changed in Hugo's search and fix the site.
 
 ## How it works
 
