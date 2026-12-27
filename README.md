@@ -74,12 +74,12 @@ The image serves the built site with [docker-static-website](https://github.com/
 
 ## Deploy
 
-A push to `main` or `dev` runs `.github/workflows/cs-hugo-build-and-deploy.yaml`: the gate, then the image, then the stack in `docker-stack-op.yaml.tpl`. The `main` service answers `anasmiracle.com` and sends `www.anasmiracle.com` to it. The `dev` service answers `beta.anasmiracle.com`.
+A push to `main` or `dev` runs `.github/workflows/cs-hugo-build-and-deploy.yaml`: the gate, then the image, then the stack in `docker-stack-op.yaml.tpl`. The `main` service answers `anasmiracle.com` and sends `www.anasmiracle.com` to it. The `dev` service answers `beta.anasmiracle.com`. The `proxy` service answers `static.anasmiracle.com`: it serves the pictures from the Backblaze B2 bucket and keeps a copy of them for an hour.
 
 The workflow and the template take these from GitHub and 1Password:
 
 - Repository variable: `ITEM_ID`. It is the only one to set on this repository.
 - Set for the whole `Coto-Studio` organisation: the secret `OP_SERVICE_ACCOUNT_TOKEN`, and the variables `WORKFLOWS_OP_REF`, `CLIENTS_VAULT_ID`, `TS_OAUTH_CLIENT_ID_OP_REF`, `TS_OAUTH_SECRET_OP_REF`, `PUSHOVER_USER_KEY_OP_REF`, `PUSHOVER_API_TOKEN_GITHUB_OP_REF`
-- Fields of the 1Password item: `deploy/image`, `deploy/stack`, `deploy/service`, `deploy/port` (3000), `deploy/host`, `deploy/user`, `domain/main` (`anasmiracle.com`), `domain/dev` (`beta.anasmiracle.com`)
+- Fields of the 1Password item: `deploy/image`, `deploy/stack`, `deploy/service`, `deploy/port` (3000), `deploy/host`, `deploy/user`, `domain/main` (`anasmiracle.com`), `domain/dev` (`beta.anasmiracle.com`), `storage/domain` (`static.anasmiracle.com`), `storage/bucket`, `storage/region`, `storage/accessKeyId`, `storage/secretAccessKey`
 
 The rendered `docker-stack-op.yaml` holds secrets and is never committed.
